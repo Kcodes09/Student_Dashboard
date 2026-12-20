@@ -170,12 +170,82 @@ export default function AlarmsClient() {
     const alarmH = Math.floor(totalMinutes / 60)
     const alarmM = totalMinutes % 60
 
-    const message = `${sessionObj.courseCode}_in_${sessionObj.room || "room"}`.replace(
-      /\s+/g,
-      "_"
+    const message = encodeURIComponent(
+      `${sessionObj.courseCode}${sessionObj.room ? ` in ${sessionObj.room}` : ""}`
     )
 
-    return `intent:#Intent;action=android.intent.action.SET_ALARM;category=android.intent.category.BROWSABLE;S.android.intent.extra.alarm.MESSAGE=${message};i.android.intent.extra.alarm.HOUR=${alarmH};i.android.intent.extra.alarm.MINUTES=${alarmM};B.android.intent.extra.alarm.SKIP_UI=false;component=com.google.android.deskclock/com.android.deskclock.HandleSetApiCalls;end`
+    // Omit hardcoded component= so Android resolves whichever Clock app is installed
+    return `intent:#Intent;action=android.intent.action.SET_ALARM;category=android.intent.category.BROWSABLE;S.android.intent.extra.alarm.MESSAGE=${message};i.android.intent.extra.alarm.HOUR=${alarmH};i.android.intent.extra.alarm.MINUTES=${alarmM};B.android.intent.extra.alarm.SKIP_UI=false;end`
+  }
+
+  const downloadClassIcs = (sessionObj: TimetableSession) => {
+    const key = getAlarmKey(sessionObj)
+    const offset = alarms[key] || 10
+    const dayToJs: Record<string, number> = {
+      S: 6,
+      M: 1,
+      T: 2,
+      W: 3,
+      Th: 4,
+      F: 5,
+    }
+    const dayToRrule: Record<string, string> = {
+      M: "MO",
+      T: "TU",
+      W: "WE",
+      Th: "TH",
+      F: "FR",
+      S: "SA",
+    }
+
+    const now = new Date()
+    const targetDay = dayToJs[sessionObj.day] ?? 1
+    const diff = (targetDay - now.getDay() + 7) % 7
+    const start = new Date(now)
+    start.setDate(now.getDate() + diff)
+    const [sh, sm] = sessionObj.startTime.split(":").map(Number)
+    const [eh, em] = (sessionObj.endTime || sessionObj.startTime).split(":").map(Number)
+    start.setHours(sh, sm, 0, 0)
+    const end = new Date(start)
+    end.setHours(eh, em, 0, 0)
+    if (end <= start) end.setHours(start.getHours() + 1)
+
+    const fmt = (d: Date) =>
+      `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(
+        d.getDate()
+      ).padStart(2, "0")}T${String(d.getHours()).padStart(2, "0")}${String(
+        d.getMinutes()
+      ).padStart(2, "0")}00`
+
+    const ics = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//Student Dashboard//Class Alarms//EN",
+      "BEGIN:VEVENT",
+      `UID:${key}@student-dashboard`,
+      `DTSTAMP:${fmt(new Date())}`,
+      `DTSTART:${fmt(start)}`,
+      `DTEND:${fmt(end)}`,
+      `RRULE:FREQ=WEEKLY;BYDAY=${dayToRrule[sessionObj.day] || "MO"}`,
+      `SUMMARY:${sessionObj.courseCode} (${sessionObj.type})`,
+      `LOCATION:${sessionObj.room || ""}`,
+      "BEGIN:VALARM",
+      "ACTION:DISPLAY",
+      `DESCRIPTION:${sessionObj.courseCode} starts in ${offset} minutes`,
+      `TRIGGER:-PT${offset}M`,
+      "END:VALARM",
+      "END:VEVENT",
+      "END:VCALENDAR",
+    ].join("\r\n")
+
+    const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement("a")
+    a.href = url
+    a.download = `${sessionObj.courseCode.replace(/\s+/g, "_")}_${sessionObj.day}.ics`
+    a.click()
+    URL.revokeObjectURL(url)
+    showToast(`Downloaded calendar alarm for ${sessionObj.courseCode}`)
   }
 
   // Group sessions by day
@@ -522,6 +592,33 @@ export default function AlarmsClient() {
                             Remind me:
                           </span>
                           <div className="flex items-center gap-2">
+                            <button
+                              type="button"
+                              onClick={() => downloadClassIcs(s)}
+                              className="p-1.5 rounded-lg transition-all hover:opacity-80"
+                              style={{
+                                backgroundColor: "rgba(59,130,246,0.1)",
+                                color: "rgb(37,99,235)",
+                              }}
+                              title="Add weekly reminder to Calendar (.ics)"
+                            >
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="14"
+                                height="14"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2.5"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              >
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                <line x1="16" y1="2" x2="16" y2="6" />
+                                <line x1="8" y1="2" x2="8" y2="6" />
+                                <line x1="3" y1="10" x2="21" y2="10" />
+                              </svg>
+                            </button>
                             {isAndroid && (
                               <a
                                 href={getAndroidClockIntentUrl(s)}
@@ -530,7 +627,7 @@ export default function AlarmsClient() {
                                   backgroundColor: "rgba(16,185,129,0.1)",
                                   color: "rgb(5,150,105)",
                                 }}
-                                title="Add to Android Clock App"
+                                title="Try opening Android Clock App"
                               >
                                 <svg
                                   xmlns="http://www.w3.org/2000/svg"

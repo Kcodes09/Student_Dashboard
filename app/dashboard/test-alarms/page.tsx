@@ -15,8 +15,11 @@ export default function TestAlarmsPage() {
       now.setMinutes(now.getMinutes() + 1)
       const h = now.getHours()
       const m = now.getMinutes()
-      const msg = "TEST101_Class"
-      setAndroidIntentUrl(`intent:#Intent;action=android.intent.action.SET_ALARM;category=android.intent.category.BROWSABLE;S.android.intent.extra.alarm.MESSAGE=${msg};i.android.intent.extra.alarm.HOUR=${h};i.android.intent.extra.alarm.MINUTES=${m};B.android.intent.extra.alarm.SKIP_UI=false;component=com.google.android.deskclock/com.android.deskclock.HandleSetApiCalls;end`)
+      const msg = encodeURIComponent("TEST101 Class")
+      // Omit hardcoded component= so Android resolves whichever Clock app is installed
+      setAndroidIntentUrl(
+        `intent:#Intent;action=android.intent.action.SET_ALARM;category=android.intent.category.BROWSABLE;S.android.intent.extra.alarm.MESSAGE=${msg};i.android.intent.extra.alarm.HOUR=${h};i.android.intent.extra.alarm.MINUTES=${m};B.android.intent.extra.alarm.SKIP_UI=false;end`
+      )
     }
     update()
     const timer = setInterval(update, 10000)
@@ -116,6 +119,49 @@ export default function TestAlarmsPage() {
     }
   }
 
+  const downloadTestIcs = () => {
+    const start = new Date()
+    start.setMinutes(start.getMinutes() + 2, 0, 0)
+    const end = new Date(start)
+    end.setHours(end.getHours() + 1)
+
+    const fmt = (d: Date) =>
+      `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(
+        d.getDate()
+      ).padStart(2, "0")}T${String(d.getHours()).padStart(2, "0")}${String(
+        d.getMinutes()
+      ).padStart(2, "0")}00`
+
+    const ics = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//Student Dashboard//Test Alarm//EN",
+      "BEGIN:VEVENT",
+      `UID:test-alarm-${Date.now()}@student-dashboard`,
+      `DTSTAMP:${fmt(new Date())}`,
+      `DTSTART:${fmt(start)}`,
+      `DTEND:${fmt(end)}`,
+      "SUMMARY:TEST101 Class Alarm",
+      "LOCATION:Test Room",
+      "BEGIN:VALARM",
+      "ACTION:DISPLAY",
+      "DESCRIPTION:TEST101 starts in 1 minute",
+      "TRIGGER:-PT1M",
+      "END:VALARM",
+      "END:VEVENT",
+      "END:VCALENDAR",
+    ].join("\r\n")
+
+    const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement("a")
+    a.href = url
+    a.download = "test-class-alarm.ics"
+    a.click()
+    URL.revokeObjectURL(url)
+    showToast("Downloaded test calendar alarm (.ics)")
+  }
+
   const removeFakeClass = () => {
     try {
       const storedSessions = localStorage.getItem("student_dashboard_sessions")
@@ -209,19 +255,31 @@ export default function TestAlarmsPage() {
       </div>
 
       <div className="bg-[var(--bg-surface)] p-6 rounded-2xl border border-[var(--border-subtle)] space-y-4 shadow-sm mt-6">
-        <h2 className="font-bold text-lg text-[var(--text-primary)]">3. Android Clock App Integration</h2>
-        <p className="text-sm text-[var(--text-muted)]">Test if the Android intent correctly opens your native clock app with an alarm.</p>
+        <h2 className="font-bold text-lg text-[var(--text-primary)]">3. Android Clock & Calendar Alarm</h2>
+        <p className="text-sm text-[var(--text-muted)]">
+          Some Android browsers (Chrome/Brave/Samsung) block direct <code>SET_ALARM</code> intents from websites because modern Clock apps restrict browser-launched intents. Try the Clock intent below (no hardcoded package), or use the <strong>.ics Calendar Alarm</strong> which works reliably on every Android &amp; iOS device.
+        </p>
         
-        <a 
-          href={androidIntentUrl}
-          className="px-4 py-2 bg-emerald-100 text-emerald-800 rounded-lg text-sm font-semibold hover:bg-emerald-200 active:scale-95 transition-all shadow-sm w-full sm:w-auto flex items-center justify-center gap-2"
-        >
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <polyline points="12 6 12 12 16 14"></polyline>
-          </svg>
-          Test Android Clock (1 min from now)
-        </a>
+        <div className="flex flex-wrap gap-3">
+          <a 
+            href={androidIntentUrl}
+            className="px-4 py-2 bg-emerald-100 text-emerald-800 rounded-lg text-sm font-semibold hover:bg-emerald-200 active:scale-95 transition-all shadow-sm w-full sm:w-auto flex items-center justify-center gap-2"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Try Android Clock (1 min from now)
+          </a>
+
+          <button
+            type="button"
+            onClick={downloadTestIcs}
+            className="px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-semibold hover:bg-blue-700 active:scale-95 transition-all shadow-sm w-full sm:w-auto"
+          >
+            Download Calendar Alarm (.ics)
+          </button>
+        </div>
       </div>
 
     </div>
