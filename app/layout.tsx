@@ -48,8 +48,8 @@ export default function RootLayout({
                   document.documentElement.classList.remove('dark');
                 }
                 
-                if (localStorage.getItem('worldCupMode') === 'true') {
-                  const team = localStorage.getItem('activeTeam') || 'Argentina';
+                if (localStorage.getItem('iplMode') === 'true') {
+                  const team = localStorage.getItem('activeTeam') || 'SRH';
                   document.documentElement.dataset.team = team.toLowerCase().replace(/\\s+/g, '-');
                 }
               } catch (_) {}

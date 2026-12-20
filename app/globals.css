@@ -138,7 +138,7 @@ button:focus-visible {
 
 
 
-/* ---------- WORLD CUP TEAMS ---------- */
+/* ---------- IPL TEAMS ---------- */
 html[data-team] {
   --bg-main: color-mix(in srgb, var(--bg-accent) 8%, #f3f4f6);
   --bg-surface: color-mix(in srgb, var(--bg-accent) 4%, #ffffff);
@@ -154,487 +154,126 @@ html.dark[data-team] {
   --bg-navbar-hover: color-mix(in srgb, var(--bg-accent) 20%, #1e293b);
   --border-subtle: color-mix(in srgb, var(--bg-accent) 20%, #334155);
 }
-html[data-team="argentina"] {
-  --bg-accent: rgb(74 179 238);
-  --bg-selected: rgb(224 242 254);
-  --text-accent: rgb(74 179 238);
-}
-html.dark[data-team="argentina"] {
-  --bg-accent: rgb(74 179 238);
-  --bg-selected: rgb(12 74 110);
-  --text-accent: rgb(125 211 252);
-}
-html[data-team="brazil"] {
-  --bg-accent: rgb(255 204 0);
+
+/* CSK - Chennai Super Kings */
+html[data-team="csk"] {
+  --bg-accent: rgb(234 179 8);
   --bg-selected: rgb(254 249 195);
-  --text-accent: rgb(255 204 0);
+  --text-accent: rgb(161 98 7);
 }
-html.dark[data-team="brazil"] {
-  --bg-accent: rgb(255 204 0);
+html.dark[data-team="csk"] {
+  --bg-accent: rgb(250 204 21);
   --bg-selected: rgb(113 63 18);
   --text-accent: rgb(253 224 71);
 }
-html[data-team="france"] {
-  --bg-accent: rgb(0 35 149);
+
+/* MI - Mumbai Indians */
+html[data-team="mi"] {
+  --bg-accent: rgb(0 75 160);
   --bg-selected: rgb(219 234 254);
-  --text-accent: rgb(0 35 149);
+  --text-accent: rgb(0 75 160);
 }
-html.dark[data-team="france"] {
-  --bg-accent: rgb(0 35 149);
+html.dark[data-team="mi"] {
+  --bg-accent: rgb(37 99 235);
   --bg-selected: rgb(30 58 138);
   --text-accent: rgb(96 165 250);
 }
-html[data-team="germany"] {
-  --bg-accent: rgb(22 22 22);
-  --bg-selected: rgb(243 244 246);
-  --text-accent: rgb(22 22 22);
-}
-html.dark[data-team="germany"] {
-  --bg-accent: rgb(22 22 22);
-  --bg-selected: rgb(17 24 39);
-  --text-accent: rgb(209 213 219);
-}
-html[data-team="spain"] {
-  --bg-accent: rgb(170 21 27);
+
+/* RCB - Royal Challengers Bengaluru */
+html[data-team="rcb"] {
+  --bg-accent: rgb(209 25 32);
   --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(170 21 27);
+  --text-accent: rgb(185 28 28);
 }
-html.dark[data-team="spain"] {
-  --bg-accent: rgb(170 21 27);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="portugal"] {
-  --bg-accent: rgb(228 37 24);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(228 37 24);
-}
-html.dark[data-team="portugal"] {
-  --bg-accent: rgb(228 37 24);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="england"] {
-  --bg-accent: rgb(206 17 36);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(206 17 36);
-}
-html.dark[data-team="england"] {
-  --bg-accent: rgb(206 17 36);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="usa"] {
-  --bg-accent: rgb(0 40 104);
-  --bg-selected: rgb(219 234 254);
-  --text-accent: rgb(0 40 104);
-}
-html.dark[data-team="usa"] {
-  --bg-accent: rgb(0 40 104);
-  --bg-selected: rgb(30 58 138);
-  --text-accent: rgb(96 165 250);
-}
-html[data-team="mexico"] {
-  --bg-accent: rgb(0 104 71);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(0 104 71);
-}
-html.dark[data-team="mexico"] {
-  --bg-accent: rgb(0 104 71);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="canada"] {
-  --bg-accent: rgb(216 6 33);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(216 6 33);
-}
-html.dark[data-team="canada"] {
-  --bg-accent: rgb(216 6 33);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="italy"] {
-  --bg-accent: rgb(0 100 170);
-  --bg-selected: rgb(219 234 254);
-  --text-accent: rgb(0 100 170);
-}
-html.dark[data-team="italy"] {
-  --bg-accent: rgb(0 100 170);
-  --bg-selected: rgb(30 58 138);
-  --text-accent: rgb(96 165 250);
-}
-html[data-team="netherlands"] {
-  --bg-accent: rgb(243 112 33);
-  --bg-selected: rgb(255 237 213);
-  --text-accent: rgb(243 112 33);
-}
-html.dark[data-team="netherlands"] {
-  --bg-accent: rgb(243 112 33);
-  --bg-selected: rgb(124 45 18);
-  --text-accent: rgb(253 186 116);
-}
-html[data-team="uruguay"] {
-  --bg-accent: rgb(0 164 228);
-  --bg-selected: rgb(224 242 254);
-  --text-accent: rgb(0 164 228);
-}
-html.dark[data-team="uruguay"] {
-  --bg-accent: rgb(0 164 228);
-  --bg-selected: rgb(12 74 110);
-  --text-accent: rgb(125 211 252);
-}
-html[data-team="croatia"] {
-  --bg-accent: rgb(255 0 0);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(255 0 0);
-}
-html.dark[data-team="croatia"] {
-  --bg-accent: rgb(255 0 0);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="belgium"] {
-  --bg-accent: rgb(237 41 57);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(237 41 57);
-}
-html.dark[data-team="belgium"] {
-  --bg-accent: rgb(237 41 57);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="japan"] {
-  --bg-accent: rgb(0 5 85);
-  --bg-selected: rgb(219 234 254);
-  --text-accent: rgb(0 5 85);
-}
-html.dark[data-team="japan"] {
-  --bg-accent: rgb(0 5 85);
-  --bg-selected: rgb(30 58 138);
-  --text-accent: rgb(96 165 250);
-}
-html[data-team="senegal"] {
-  --bg-accent: rgb(0 133 63);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(0 133 63);
-}
-html.dark[data-team="senegal"] {
-  --bg-accent: rgb(0 133 63);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="morocco"] {
-  --bg-accent: rgb(193 39 45);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(193 39 45);
-}
-html.dark[data-team="morocco"] {
-  --bg-accent: rgb(193 39 45);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="south korea"] {
-  --bg-accent: rgb(205 46 58);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(205 46 58);
-}
-html.dark[data-team="south korea"] {
-  --bg-accent: rgb(205 46 58);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="switzerland"] {
-  --bg-accent: rgb(213 43 30);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(213 43 30);
-}
-html.dark[data-team="switzerland"] {
-  --bg-accent: rgb(213 43 30);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="denmark"] {
-  --bg-accent: rgb(200 16 46);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(200 16 46);
-}
-html.dark[data-team="denmark"] {
-  --bg-accent: rgb(200 16 46);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="colombia"] {
-  --bg-accent: rgb(252 209 22);
-  --bg-selected: rgb(254 249 195);
-  --text-accent: rgb(252 209 22);
-}
-html.dark[data-team="colombia"] {
-  --bg-accent: rgb(252 209 22);
-  --bg-selected: rgb(113 63 18);
-  --text-accent: rgb(253 224 71);
-}
-html[data-team="chile"] {
-  --bg-accent: rgb(213 43 30);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(213 43 30);
-}
-html.dark[data-team="chile"] {
-  --bg-accent: rgb(213 43 30);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="nigeria"] {
-  --bg-accent: rgb(0 135 81);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(0 135 81);
-}
-html.dark[data-team="nigeria"] {
-  --bg-accent: rgb(0 135 81);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="cameroon"] {
-  --bg-accent: rgb(0 122 94);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(0 122 94);
-}
-html.dark[data-team="cameroon"] {
-  --bg-accent: rgb(0 122 94);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="ghana"] {
-  --bg-accent: rgb(206 17 38);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(206 17 38);
-}
-html.dark[data-team="ghana"] {
-  --bg-accent: rgb(206 17 38);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="algeria"] {
-  --bg-accent: rgb(0 102 51);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(0 102 51);
-}
-html.dark[data-team="algeria"] {
-  --bg-accent: rgb(0 102 51);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="ivory coast"] {
-  --bg-accent: rgb(247 127 0);
-  --bg-selected: rgb(255 237 213);
-  --text-accent: rgb(247 127 0);
-}
-html.dark[data-team="ivory coast"] {
-  --bg-accent: rgb(247 127 0);
-  --bg-selected: rgb(124 45 18);
-  --text-accent: rgb(253 186 116);
-}
-html[data-team="egypt"] {
-  --bg-accent: rgb(206 17 38);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(206 17 38);
-}
-html.dark[data-team="egypt"] {
-  --bg-accent: rgb(206 17 38);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="ecuador"] {
-  --bg-accent: rgb(255 209 0);
-  --bg-selected: rgb(254 249 195);
-  --text-accent: rgb(255 209 0);
-}
-html.dark[data-team="ecuador"] {
-  --bg-accent: rgb(255 209 0);
-  --bg-selected: rgb(113 63 18);
-  --text-accent: rgb(253 224 71);
-}
-html[data-team="peru"] {
-  --bg-accent: rgb(217 16 35);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(217 16 35);
-}
-html.dark[data-team="peru"] {
-  --bg-accent: rgb(217 16 35);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="wales"] {
-  --bg-accent: rgb(200 16 46);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(200 16 46);
-}
-html.dark[data-team="wales"] {
-  --bg-accent: rgb(200 16 46);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="serbia"] {
-  --bg-accent: rgb(198 54 60);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(198 54 60);
-}
-html.dark[data-team="serbia"] {
-  --bg-accent: rgb(198 54 60);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="poland"] {
-  --bg-accent: rgb(220 20 60);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(220 20 60);
-}
-html.dark[data-team="poland"] {
-  --bg-accent: rgb(220 20 60);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="sweden"] {
-  --bg-accent: rgb(254 203 0);
-  --bg-selected: rgb(254 249 195);
-  --text-accent: rgb(254 203 0);
-}
-html.dark[data-team="sweden"] {
-  --bg-accent: rgb(254 203 0);
-  --bg-selected: rgb(113 63 18);
-  --text-accent: rgb(253 224 71);
-}
-html[data-team="australia"] {
-  --bg-accent: rgb(255 205 0);
-  --bg-selected: rgb(254 249 195);
-  --text-accent: rgb(255 205 0);
-}
-html.dark[data-team="australia"] {
-  --bg-accent: rgb(255 205 0);
-  --bg-selected: rgb(113 63 18);
-  --text-accent: rgb(253 224 71);
-}
-html[data-team="iran"] {
-  --bg-accent: rgb(35 159 64);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(35 159 64);
-}
-html.dark[data-team="iran"] {
-  --bg-accent: rgb(35 159 64);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="saudi arabia"] {
-  --bg-accent: rgb(0 108 53);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(0 108 53);
-}
-html.dark[data-team="saudi arabia"] {
-  --bg-accent: rgb(0 108 53);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="costa rica"] {
-  --bg-accent: rgb(206 17 38);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(206 17 38);
-}
-html.dark[data-team="costa rica"] {
-  --bg-accent: rgb(206 17 38);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="jamaica"] {
-  --bg-accent: rgb(0 155 58);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(0 155 58);
-}
-html.dark[data-team="jamaica"] {
-  --bg-accent: rgb(0 155 58);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="panama"] {
-  --bg-accent: rgb(194 32 46);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(194 32 46);
-}
-html.dark[data-team="panama"] {
-  --bg-accent: rgb(194 32 46);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="honduras"] {
-  --bg-accent: rgb(0 115 207);
-  --bg-selected: rgb(219 234 254);
-  --text-accent: rgb(0 115 207);
-}
-html.dark[data-team="honduras"] {
-  --bg-accent: rgb(0 115 207);
-  --bg-selected: rgb(30 58 138);
-  --text-accent: rgb(96 165 250);
-}
-html[data-team="mali"] {
-  --bg-accent: rgb(20 181 58);
-  --bg-selected: rgb(209 250 229);
-  --text-accent: rgb(20 181 58);
-}
-html.dark[data-team="mali"] {
-  --bg-accent: rgb(20 181 58);
-  --bg-selected: rgb(6 78 59);
-  --text-accent: rgb(52 211 153);
-}
-html[data-team="tunisia"] {
-  --bg-accent: rgb(231 0 19);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(231 0 19);
-}
-html.dark[data-team="tunisia"] {
-  --bg-accent: rgb(231 0 19);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="qatar"] {
-  --bg-accent: rgb(141 27 61);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(141 27 61);
-}
-html.dark[data-team="qatar"] {
-  --bg-accent: rgb(141 27 61);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="new zealand"] {
-  --bg-accent: rgb(255 255 255);
-  --bg-selected: rgb(243 244 246);
-  --text-accent: rgb(255 255 255);
-}
-html.dark[data-team="new zealand"] {
-  --bg-accent: rgb(255 255 255);
-  --bg-selected: rgb(31 41 55);
-  --text-accent: rgb(209 213 219);
-}
-html[data-team="venezuela"] {
-  --bg-accent: rgb(128 0 0);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(128 0 0);
-}
-html.dark[data-team="venezuela"] {
-  --bg-accent: rgb(128 0 0);
-  --bg-selected: rgb(127 29 29);
-  --text-accent: rgb(248 113 113);
-}
-html[data-team="paraguay"] {
-  --bg-accent: rgb(213 43 30);
-  --bg-selected: rgb(254 226 226);
-  --text-accent: rgb(213 43 30);
-}
-html.dark[data-team="paraguay"] {
-  --bg-accent: rgb(213 43 30);
+html.dark[data-team="rcb"] {
+  --bg-accent: rgb(220 38 38);
   --bg-selected: rgb(127 29 29);
   --text-accent: rgb(248 113 113);
 }
 
+/* KKR - Kolkata Knight Riders */
+html[data-team="kkr"] {
+  --bg-accent: rgb(58 34 93);
+  --bg-selected: rgb(237 233 254);
+  --text-accent: rgb(76 29 149);
+}
+html.dark[data-team="kkr"] {
+  --bg-accent: rgb(124 58 237);
+  --bg-selected: rgb(76 29 149);
+  --text-accent: rgb(196 181 253);
+}
+
+/* SRH - Sunrisers Hyderabad */
+html[data-team="srh"] {
+  --bg-accent: rgb(242 101 34);
+  --bg-selected: rgb(255 237 213);
+  --text-accent: rgb(194 65 12);
+}
+html.dark[data-team="srh"] {
+  --bg-accent: rgb(249 115 22);
+  --bg-selected: rgb(124 45 18);
+  --text-accent: rgb(253 186 116);
+}
+
+/* RR - Rajasthan Royals */
+html[data-team="rr"] {
+  --bg-accent: rgb(234 26 133);
+  --bg-selected: rgb(252 231 243);
+  --text-accent: rgb(190 24 93);
+}
+html.dark[data-team="rr"] {
+  --bg-accent: rgb(236 72 153);
+  --bg-selected: rgb(131 24 67);
+  --text-accent: rgb(249 168 212);
+}
+
+/* DC - Delhi Capitals */
+html[data-team="dc"] {
+  --bg-accent: rgb(23 71 158);
+  --bg-selected: rgb(219 234 254);
+  --text-accent: rgb(23 71 158);
+}
+html.dark[data-team="dc"] {
+  --bg-accent: rgb(59 130 246);
+  --bg-selected: rgb(30 58 138);
+  --text-accent: rgb(147 197 253);
+}
+
+/* PBKS - Punjab Kings */
+html[data-team="pbks"] {
+  --bg-accent: rgb(221 31 45);
+  --bg-selected: rgb(254 226 226);
+  --text-accent: rgb(185 28 28);
+}
+html.dark[data-team="pbks"] {
+  --bg-accent: rgb(239 68 68);
+  --bg-selected: rgb(127 29 29);
+  --text-accent: rgb(252 165 165);
+}
+
+/* GT - Gujarat Titans */
+html[data-team="gt"] {
+  --bg-accent: rgb(27 33 51);
+  --bg-selected: rgb(226 232 240);
+  --text-accent: rgb(30 41 59);
+}
+html.dark[data-team="gt"] {
+  --bg-accent: rgb(56 189 248);
+  --bg-selected: rgb(12 74 110);
+  --text-accent: rgb(125 211 252);
+}
+
+/* LSG - Lucknow Super Giants */
+html[data-team="lsg"] {
+  --bg-accent: rgb(0 164 228);
+  --bg-selected: rgb(224 242 254);
+  --text-accent: rgb(3 105 161);
+}
+html.dark[data-team="lsg"] {
+  --bg-accent: rgb(14 165 233);
+  --bg-selected: rgb(12 74 110);
+  --text-accent: rgb(125 211 252);
+}
 /* ---------- DRIVER.JS DARK MODE ---------- */
 .driver-theme-dark {
   --driver-popover-bg: var(--bg-surface);

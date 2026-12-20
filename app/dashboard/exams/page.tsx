@@ -2,6 +2,7 @@ export const dynamic = "force-dynamic"
 
 import Navbar from "@/app/components/Navbar"
 import { getServerSession } from "next-auth"
+import { redirect } from "next/navigation"
 import { authOptions } from "@/app/lib/auth"
 
 import officialExams from "@/lib/data/exams_normalized.json"
@@ -28,6 +29,10 @@ function normalizeCourseCode(code: string) {
   return code.replace(/\s+/g, "").toUpperCase()
 }
 
+function cleanText(text?: string) {
+  return text ? text.replace(/\s+/g, " ").trim() : ""
+}
+
 function toDate(exam: ExamItem) {
   const [day, month] = exam.date.split("/").map(Number)
   return new Date(Date.UTC(academicCalendar.year, month - 1, day))
@@ -51,16 +56,17 @@ function getFirstMidsemDate() {
 }
 
 function getCalendarDates() {
+  const yearStr = String(academicCalendar.year)
   const midsemDays = academicCalendar.days.filter(
-    d => d.label.toLowerCase().includes("mid-semester examinations") && d.date.startsWith("2026")
+    d => d.label.toLowerCase().includes("mid-semester examinations") && d.date.startsWith(yearStr)
   ).map(d => {
-    const [y, m, day] = d.date.split("-")
+    const [, m, day] = d.date.split("-")
     return `${day}/${m}`
   })
 
   // Compre ranges from begin to end
-  const compreBegin = academicCalendar.days.find(d => d.label.toLowerCase().includes("comprehensive examinations begin") && d.date.startsWith("2026"))
-  const compreEnd = academicCalendar.days.find(d => d.label.toLowerCase().includes("comprehensive examinations end") && d.date.startsWith("2026"))
+  const compreBegin = academicCalendar.days.find(d => d.label.toLowerCase().includes("comprehensive examinations begin") && d.date.startsWith(yearStr))
+  const compreEnd = academicCalendar.days.find(d => d.label.toLowerCase().includes("comprehensive examinations end") && d.date.startsWith(yearStr))
   
   const compreDays: string[] = []
   if (compreBegin && compreEnd) {
@@ -81,7 +87,7 @@ function getCalendarDates() {
 
 export default async function ExamsPage() {
   const session = await getServerSession(authOptions)
-  if (!session?.user?.email) return null
+  if (!session?.user?.email) redirect("/login")
 
   const email = session.user.email
 
@@ -110,7 +116,7 @@ export default async function ExamsPage() {
       return {
         id: e.id,
         courseCode: e.courseCode,
-        courseTitle: e.courseTitle,
+        courseTitle: cleanText(e.courseTitle),
         type: e.type,
         date: `${d
           .getUTCDate()
@@ -126,11 +132,16 @@ export default async function ExamsPage() {
   /* ---------- OFFICIAL EXAMS ---------- */
 
   const officialExamsFiltered: ExamItem[] =
-    (officialExams as ExamItem[]).filter(e =>
-      ttCourses.includes(
-        normalizeCourseCode(e.courseCode)
+    (officialExams as ExamItem[])
+      .filter(e =>
+        ttCourses.includes(
+          normalizeCourseCode(e.courseCode)
+        )
       )
-    )
+      .map(e => ({
+        ...e,
+        courseTitle: cleanText(e.courseTitle),
+      }))
 
   /* ---------- MERGE ---------- */
 
@@ -186,6 +197,7 @@ export default async function ExamsPage() {
           endsems={endsems}
           midsemCalendarDates={midsemCalendarDates}
           compreCalendarDates={compreCalendarDates}
+          academicYear={academicCalendar.year}
         />
       </main>
     </>

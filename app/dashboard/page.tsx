@@ -101,9 +101,8 @@ export default async function DashboardPage() {
 
           <DashboardCard
             title="Alarms"
-            description="Set custom alarms for your classes"
+            description="Set custom alarms and reminders for your classes"
             href="/dashboard/alarms"
-            comingSoon
           />
         </div>
       </main>

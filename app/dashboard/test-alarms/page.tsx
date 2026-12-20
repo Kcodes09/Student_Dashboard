@@ -1,10 +1,12 @@
 "use client"
 
 import { useState, useEffect } from "react"
+import { useAlertSound } from "@/app/hooks/useAlertSound"
 
 export default function TestAlarmsPage() {
   const [toast, setToast] = useState<string | null>(null)
   const [androidIntentUrl, setAndroidIntentUrl] = useState<string>("#")
+  const playAlert = useAlertSound()
 
   // Update intent url every 10 seconds to keep it ~1 min ahead
   useEffect(() => {
@@ -39,7 +41,7 @@ export default function TestAlarmsPage() {
       new Notification("Test Alarm: Database Systems", {
         body: "Starts in 10 minutes at 10:00 in Room 402",
         tag: "test-alarm-1",
-        icon: "/globe.svg"
+        icon: "/icon"
       })
       showToast("Direct notification sent")
     }
@@ -114,6 +116,30 @@ export default function TestAlarmsPage() {
     }
   }
 
+  const removeFakeClass = () => {
+    try {
+      const storedSessions = localStorage.getItem("student_dashboard_sessions")
+      if (storedSessions) {
+        const sessions = JSON.parse(storedSessions).filter((s: any) => s.courseCode !== "TEST101")
+        localStorage.setItem("student_dashboard_sessions", JSON.stringify(sessions))
+      }
+
+      const storedAlarms = localStorage.getItem("student_dashboard_alarms")
+      if (storedAlarms) {
+        const alarms = JSON.parse(storedAlarms)
+        Object.keys(alarms).forEach((k) => {
+          if (k.startsWith("class-TEST101-")) delete alarms[k]
+        })
+        localStorage.setItem("student_dashboard_alarms", JSON.stringify(alarms))
+      }
+
+      showToast("Removed TEST101 fake class & alarm")
+    } catch (e) {
+      console.error(e)
+      showToast("Failed to remove fake class")
+    }
+  }
+
   return (
     <div className="p-6 max-w-2xl mx-auto space-y-6">
       <h1 className="text-2xl font-bold text-[var(--text-primary)] mb-4">Alarm Tester</h1>
@@ -142,6 +168,16 @@ export default function TestAlarmsPage() {
           >
             Service Worker Notification
           </button>
+
+          <button
+            onClick={() => {
+              playAlert()
+              showToast("Playing test alarm sound")
+            }}
+            className="px-4 py-2 bg-[var(--bg-main)] border border-[var(--border-subtle)] text-[var(--text-primary)] rounded-lg text-sm font-semibold hover:opacity-90 active:scale-95 transition-all shadow-sm"
+          >
+            Play Alert Sound
+          </button>
         </div>
       </div>
 
@@ -155,12 +191,21 @@ export default function TestAlarmsPage() {
           After clicking, just wait approximately 1 minute for the background `NotificationManager` to detect it and fire the alarm.
         </p>
         
-        <button 
-          onClick={injectFakeUpcomingClass}
-          className="px-4 py-2 bg-green-600 text-white rounded-lg text-sm font-semibold hover:bg-green-700 active:scale-95 transition-all shadow-sm w-full sm:w-auto"
-        >
-          Inject Fake Class & Wait 1 Minute
-        </button>
+        <div className="flex flex-wrap gap-3">
+          <button 
+            onClick={injectFakeUpcomingClass}
+            className="px-4 py-2 bg-green-600 text-white rounded-lg text-sm font-semibold hover:bg-green-700 active:scale-95 transition-all shadow-sm w-full sm:w-auto"
+          >
+            Inject Fake Class & Wait 1 Minute
+          </button>
+
+          <button
+            onClick={removeFakeClass}
+            className="px-4 py-2 bg-red-600/10 text-red-600 border border-red-500/30 rounded-lg text-sm font-semibold hover:bg-red-600/20 active:scale-95 transition-all w-full sm:w-auto"
+          >
+            Remove Fake Class
+          </button>
+        </div>
       </div>
 
       <div className="bg-[var(--bg-surface)] p-6 rounded-2xl border border-[var(--border-subtle)] space-y-4 shadow-sm mt-6">

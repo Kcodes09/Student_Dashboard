@@ -5,29 +5,52 @@ import { createContext, useContext, useEffect, useState } from "react"
 export type Theme = "light" | "dark"
 
 export const TEAMS = [
-  "Argentina", "Brazil", "France", "Germany", "Spain", "Portugal", "England", "USA",
-  "Mexico", "Canada", "Italy", "Netherlands", "Uruguay", "Croatia", "Belgium", "Japan",
-  "Senegal", "Morocco", "South Korea", "Switzerland", "Denmark", "Colombia",
-  "Ghana", "Algeria", "Ivory Coast", "Egypt", "Ecuador",
-  "Sweden", "Australia", "Iran", "Saudi Arabia",
-  "Panama", "Tunisia", "Qatar", "New Zealand", "Paraguay"
+  "CSK",
+  "MI",
+  "RCB",
+  "KKR",
+  "SRH",
+  "RR",
+  "DC",
+  "PBKS",
+  "GT",
+  "LSG",
 ]
+
+export const TEAM_LABELS: Record<string, string> = {
+  CSK: "Chennai Super Kings",
+  MI: "Mumbai Indians",
+  RCB: "Royal Challengers Bengaluru",
+  KKR: "Kolkata Knight Riders",
+  SRH: "Sunrisers Hyderabad",
+  RR: "Rajasthan Royals",
+  DC: "Delhi Capitals",
+  PBKS: "Punjab Kings",
+  GT: "Gujarat Titans",
+  LSG: "Lucknow Super Giants",
+}
+
+const DEFAULT_TEAM = "SRH"
 
 type ThemeContextType = {
   theme: Theme
   toggleTheme: () => void
-  worldCupMode: boolean
-  toggleWorldCupMode: () => void
+  iplMode: boolean
+  toggleIplMode: () => void
   activeTeam: string
   setActiveTeam: (team: string) => void
 }
 
 const ThemeContext = createContext<ThemeContextType | null>(null)
 
+function toTeamKey(team: string) {
+  return team.toLowerCase().replace(/\s+/g, "-")
+}
+
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<Theme>("light")
-  const [worldCupMode, setWorldCupMode] = useState<boolean>(false)
-  const [activeTeam, setActiveTeamState] = useState<string>("Argentina")
+  const [iplMode, setIplMode] = useState<boolean>(false)
+  const [activeTeam, setActiveTeamState] = useState<string>(DEFAULT_TEAM)
 
   useEffect(() => {
     const storedTheme = localStorage.getItem("theme") as Theme | null
@@ -35,14 +58,16 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     setTheme(initialTheme)
     document.documentElement.classList.toggle("dark", initialTheme === "dark")
 
-    const storedMode = localStorage.getItem("worldCupMode") === "true"
-    const storedTeam = localStorage.getItem("activeTeam") ?? "Argentina"
+    const storedMode = localStorage.getItem("iplMode") === "true"
+    const rawStoredTeam = localStorage.getItem("activeTeam")
+    const storedTeam =
+      rawStoredTeam && TEAMS.includes(rawStoredTeam) ? rawStoredTeam : DEFAULT_TEAM
 
-    setWorldCupMode(storedMode)
+    setIplMode(storedMode)
     setActiveTeamState(storedTeam)
 
     if (storedMode) {
-      document.documentElement.dataset.team = storedTeam.toLowerCase().replace(/\s+/g, '-')
+      document.documentElement.dataset.team = toTeamKey(storedTeam)
     } else {
       delete document.documentElement.dataset.team
     }
@@ -57,12 +82,12 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     })
   }
 
-  const toggleWorldCupMode = () => {
-    setWorldCupMode((prev) => {
+  const toggleIplMode = () => {
+    setIplMode((prev) => {
       const next = !prev
-      localStorage.setItem("worldCupMode", String(next))
+      localStorage.setItem("iplMode", String(next))
       if (next) {
-        document.documentElement.dataset.team = activeTeam.toLowerCase().replace(/\s+/g, '-')
+        document.documentElement.dataset.team = toTeamKey(activeTeam)
       } else {
         delete document.documentElement.dataset.team
       }
@@ -73,13 +98,22 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const setActiveTeam = (team: string) => {
     setActiveTeamState(team)
     localStorage.setItem("activeTeam", team)
-    if (worldCupMode) {
-      document.documentElement.dataset.team = team.toLowerCase().replace(/\s+/g, '-')
+    if (iplMode) {
+      document.documentElement.dataset.team = toTeamKey(team)
     }
   }
 
   return (
-    <ThemeContext.Provider value={{ theme, toggleTheme, worldCupMode, toggleWorldCupMode, activeTeam, setActiveTeam }}>
+    <ThemeContext.Provider
+      value={{
+        theme,
+        toggleTheme,
+        iplMode,
+        toggleIplMode,
+        activeTeam,
+        setActiveTeam,
+      }}
+    >
       {children}
     </ThemeContext.Provider>
   )
@@ -90,7 +124,3 @@ export function useTheme() {
   if (!ctx) throw new Error("useTheme must be used inside ThemeProvider")
   return ctx
 }
-
-
-
-

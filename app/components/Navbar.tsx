@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { signOut } from "next-auth/react"
 import { usePathname } from "next/navigation"
-import { useTheme, TEAMS } from "@/app/components/ThemeProvider"
+import { useTheme, TEAMS, TEAM_LABELS } from "@/app/components/ThemeProvider"
 import ClashAlert from "./ClashAlert"
 
 interface NavbarProps {
@@ -15,7 +15,7 @@ interface NavbarProps {
 }
 
 export default function Navbar({ user }: NavbarProps) {
-  const { theme, toggleTheme, worldCupMode, toggleWorldCupMode, activeTeam, setActiveTeam } = useTheme()
+  const { theme, toggleTheme, iplMode, toggleIplMode, activeTeam, setActiveTeam } = useTheme()
   const [menuOpen, setMenuOpen] = useState(false)
   const pathname = usePathname()
 
@@ -110,25 +110,25 @@ export default function Navbar({ user }: NavbarProps) {
             </svg>
           </button>
 
-          {/* World Cup Mode Toggle */}
+          {/* IPL Mode Toggle */}
           <button
-            onClick={toggleWorldCupMode}
+            onClick={toggleIplMode}
             className="rounded-lg px-2.5 py-1.5 text-base transition-all border"
             style={{
-              backgroundColor: worldCupMode ? "rgba(251,191,36,0.15)" : "transparent",
-              borderColor: worldCupMode ? "rgb(251,191,36)" : "transparent",
+              backgroundColor: iplMode ? "rgba(251,191,36,0.15)" : "transparent",
+              borderColor: iplMode ? "rgb(251,191,36)" : "transparent",
             }}
-            title="World Cup Mode"
+            title="IPL Mode"
           >
-            🏆
+            🏏
           </button>
 
           {/* Team Selector Dropdown */}
-          {worldCupMode && (
+          {iplMode && (
             <select
               value={activeTeam}
               onChange={(e) => setActiveTeam(e.target.value)}
-              className="rounded-lg border px-2 py-1.5 text-sm font-medium focus:outline-none focus:ring-2 w-36"
+              className="rounded-lg border px-2 py-1.5 text-sm font-medium focus:outline-none focus:ring-2 w-40"
               style={{
                 borderColor: "var(--border-subtle)",
                 backgroundColor: "var(--bg-surface)",
@@ -136,7 +136,9 @@ export default function Navbar({ user }: NavbarProps) {
               }}
             >
               {TEAMS.map(team => (
-                <option key={team} value={team}>{team}</option>
+                <option key={team} value={team} title={TEAM_LABELS[team]}>
+                  {team} — {TEAM_LABELS[team]?.split(" ")[0]}
+                </option>
               ))}
             </select>
           )}
@@ -330,25 +332,25 @@ export default function Navbar({ user }: NavbarProps) {
                 })}
               </div>
 
-              {/* MOBILE WORLD CUP MODE */}
+              {/* MOBILE IPL MODE */}
               <div
                 className="px-4 py-3 border-t"
                 style={{ borderColor: "var(--border-subtle)" }}
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-sm font-medium" style={{ color: "var(--text-primary)" }}>🏆 World Cup Mode</span>
+                  <span className="text-sm font-medium" style={{ color: "var(--text-primary)" }}>🏏 IPL Mode</span>
                   <button
-                    onClick={toggleWorldCupMode}
+                    onClick={toggleIplMode}
                     className="w-10 h-5 rounded-full relative transition-colors"
-                    style={{ backgroundColor: worldCupMode ? "rgb(245,158,11)" : "var(--bg-muted)" }}
+                    style={{ backgroundColor: iplMode ? "rgb(245,158,11)" : "var(--bg-muted)" }}
                   >
                     <div
                       className="absolute top-0.5 left-0.5 bg-white w-4 h-4 rounded-full transition-transform shadow-sm"
-                      style={{ transform: worldCupMode ? "translateX(20px)" : "translateX(0)" }}
+                      style={{ transform: iplMode ? "translateX(20px)" : "translateX(0)" }}
                     />
                   </button>
                 </div>
-                {worldCupMode && (
+                {iplMode && (
                   <select
                     value={activeTeam}
                     onChange={(e) => setActiveTeam(e.target.value)}
@@ -360,7 +362,9 @@ export default function Navbar({ user }: NavbarProps) {
                     }}
                   >
                     {TEAMS.map(team => (
-                      <option key={team} value={team}>{team}</option>
+                      <option key={team} value={team}>
+                        {team} — {TEAM_LABELS[team]}
+                      </option>
                     ))}
                   </select>
                 )}
