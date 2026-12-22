@@ -152,26 +152,37 @@ export function getYear1Cdcs(
   return (YEAR1_GROUPS[group][sem] ?? []).filter(c => availableCodes.has(c))
 }
 
-export function inferSemesterKey(parsed: ReturnType<typeof parseBitsId>) {
-  if (!parsed) return "year2_sem1"
+export function inferSemesterKey(
+  parsed: ReturnType<typeof parseBitsId>,
+  academicYearStart = 2026,
+  term: "sem1" | "sem2" = "sem1"
+) {
+  if (!parsed) return term === "sem2" ? "year2_sem2" : "year2_sem1"
 
   const isDual =
     parsed.branches.some((b) => b.type === "MSc") &&
     parsed.branches.some((b) => b.type === "BE")
 
-  if (parsed.isYear1) {
-    return "sem1"
+  const yearDiff = academicYearStart - parsed.year
+  if (yearDiff <= 0) {
+    return term
+  } else if (yearDiff === 1) {
+    return `year2_${term}`
+  } else if (yearDiff === 2) {
+    return `year3_${term}`
+  } else if (yearDiff === 3 && isDual) {
+    return `year4_${term}`
   } else {
-    const currentYear = 2026 // Assuming Fall 2026
-    const yearDiff = currentYear - parsed.year
-    if (yearDiff === 1) return "year2_sem1"
-    else if (yearDiff === 2) return "year3_sem1"
-    else if (yearDiff === 3 && isDual) return "year4_sem1"
-    else return "year2_sem1" // Fallback
+    return `year2_${term}` // Fallback
   }
 }
 
-export function getCdcsForId(idNumber: string, manualSemKey?: string): CDC[] {
+export function getCdcsForId(
+  idNumber: string,
+  manualSemKey?: string,
+  academicYearStart = 2026,
+  term: "sem1" | "sem2" = "sem1"
+): CDC[] {
   const parsed = parseBitsId(idNumber)
   if (!parsed) return []
 
@@ -179,7 +190,7 @@ export function getCdcsForId(idNumber: string, manualSemKey?: string): CDC[] {
     parsed.branches.some((b) => b.type === "MSc") &&
     parsed.branches.some((b) => b.type === "BE")
 
-  const selectedSemKey = manualSemKey || inferSemesterKey(parsed)
+  const selectedSemKey = manualSemKey || inferSemesterKey(parsed, academicYearStart, term)
 
   const list: CDC[] = []
   const seen = new Set<string>()
@@ -218,7 +229,7 @@ export function getCdcsForId(idNumber: string, manualSemKey?: string): CDC[] {
   }
 
   // Find previous CDCs to avoid duplicates in upper years
-  if (!parsed.isYear1) {
+  if (selectedSemKey !== "sem1" && selectedSemKey !== "sem2") {
     const currentIndex = semOrder.indexOf(selectedSemKey)
     if (currentIndex > 0) {
       for (let i = 0; i < currentIndex; i++) {
@@ -279,10 +290,8 @@ export function getCdcsForId(idNumber: string, manualSemKey?: string): CDC[] {
     }
   }
 
-  if (parsed.isYear1) {
-    if (selectedSemKey === "sem1" || selectedSemKey === "sem2") {
-      addCdcs((cdcData.year_1 as any)[selectedSemKey])
-    }
+  if (selectedSemKey === "sem1" || selectedSemKey === "sem2") {
+    addCdcs((cdcData.year_1 as any)[selectedSemKey])
   } else {
     if (selectedSemKey.startsWith("year")) {
       const match = selectedSemKey.match(/year(\d+)_sem(\d+)/)

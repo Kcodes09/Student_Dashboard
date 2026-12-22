@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import "./globals.css"
 import { ThemeProvider } from "@/app/components/ThemeProvider"
+import { SemesterProvider } from "@/app/components/SemesterProvider"
 import AuthProvider from "./components/SessionProvider"
 import { NotificationManager } from "./components/NotificationManager"
 
@@ -60,11 +61,13 @@ export default function RootLayout({
       <body className="h-screen ">
         <AuthProvider>
           <ThemeProvider>
-            <BranchPrompt />
-            <PwaInstallPrompt />
-            <NotificationManager />
-            <ProductTour />
-            {children}
+            <SemesterProvider>
+              <BranchPrompt />
+              <PwaInstallPrompt />
+              <NotificationManager />
+              <ProductTour />
+              {children}
+            </SemesterProvider>
           </ThemeProvider>
         </AuthProvider>
       </body>

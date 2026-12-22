@@ -3,6 +3,7 @@ import { getServerSession } from "next-auth"
 import { authOptions } from "@/app/lib/auth"
 import fs from "fs/promises"
 import path from "path"
+import { getSemesterMeta } from "@/app/lib/timetable/semesters"
 
 export async function POST(req: Request) {
   try {
@@ -18,7 +19,8 @@ export async function POST(req: Request) {
     }
 
     const body = await req.json()
-    const { timetableData } = body
+    const { timetableData, semester } = body
+    const semesterMeta = getSemesterMeta(semester)
 
     if (!timetableData || !Array.isArray(timetableData)) {
       return NextResponse.json(
@@ -27,8 +29,8 @@ export async function POST(req: Request) {
       )
     }
 
-    // Write to mastertt.json
-    const filePath = path.join(process.cwd(), "data", "mastertt.json")
+    // Write to the selected semester's master timetable file
+    const filePath = path.join(process.cwd(), "data", semesterMeta.fileName)
     let existingData: any[] = []
     try {
       const fileContent = await fs.readFile(filePath, "utf-8")
@@ -117,7 +119,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       success: true,
-      message: `Successfully updated ${updatedCount} and added ${addedCount} courses in mastertt.json, and processed ${updatedExamsCount} exams!`,
+      message: `Successfully updated ${updatedCount} and added ${addedCount} courses in ${semesterMeta.fileName} (${semesterMeta.label}), and processed ${updatedExamsCount} exams!`,
     })
   } catch (err: any) {
     console.error("ADMIN SAVE ERROR:", err)

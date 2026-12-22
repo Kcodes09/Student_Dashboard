@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 
 import academicCalendar from "@/lib/data/academic_calendar.json";
 import officialExams from "@/lib/data/exams_normalized.json";
-import masterTT from "@/data/mastertt.json";
+import { getMasterTT } from "@/app/lib/timetable/semesters";
 import { generateStudentTT } from "@/app/lib/timetable/generateStudentTT";
 
 function normalizeCourseCode(code: string) {
@@ -33,6 +33,8 @@ export async function GET(req: Request) {
         .map(([code]) => normalizeCourseCode(code));
 
     // Sessions
+    const { searchParams } = new URL(req.url);
+    const masterTT = getMasterTT(searchParams.get("semester"));
     const rawSessions = generateStudentTT(masterTT, selectedSections);
     const sessions = rawSessions.map((s) => ({
         ...s,

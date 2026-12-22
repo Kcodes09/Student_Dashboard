@@ -3,7 +3,8 @@
 import { useState, useMemo, useRef, useEffect } from "react"
 import { motion } from "framer-motion"
 import { Search, Clock, MapPin, X, User } from "lucide-react"
-import masterTT from "@/data/mastertt.json"
+import { useSemester } from "@/app/components/SemesterProvider"
+import type { SemesterId } from "@/app/lib/timetable/semesters"
 
 interface SessionInfo {
   courseCode: string
@@ -38,6 +39,7 @@ function cleanText(text: string) {
 }
 
 export default function FacultyAvailabilityClient() {
+  const { semester, semesters, masterTT, setSemester } = useSemester()
   const [searchQuery, setSearchQuery] = useState("")
   const [selectedFaculty, setSelectedFaculty] = useState<string | null>(null)
   const [dropdownOpen, setDropdownOpen] = useState(false)
@@ -89,7 +91,7 @@ export default function FacultyAvailabilityClient() {
     })
 
     return map
-  }, [])
+  }, [masterTT])
 
   const facultyNames = useMemo(
     () => Array.from(facultyData.keys()).sort(),
@@ -139,13 +141,48 @@ export default function FacultyAvailabilityClient() {
       {/* Search Section */}
       <div
         ref={searchContainerRef}
-        className="p-4 sm:p-6 rounded-2xl border relative z-20"
+        className="p-4 sm:p-6 rounded-2xl border relative z-20 space-y-4"
         style={{
           backgroundColor: "var(--bg-surface)",
           borderColor: "var(--border-subtle)",
           boxShadow: "var(--shadow-sm)",
         }}
       >
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span
+            className="text-xs font-semibold uppercase tracking-wider"
+            style={{ color: "var(--text-muted)" }}
+          >
+            Timetable Semester
+          </span>
+          <select
+            aria-label="Select faculty timetable semester"
+            value={semester}
+            onChange={(e) => {
+              setSemester(e.target.value as SemesterId)
+              setDropdownOpen(false)
+            }}
+            className="px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 cursor-pointer"
+            style={{
+              backgroundColor: "var(--bg-surface)",
+              borderColor: "var(--border-subtle)",
+              color: "var(--text-primary)",
+            }}
+          >
+            {semesters.map((s) => (
+              <option
+                key={s.id}
+                value={s.id}
+                style={{
+                  backgroundColor: "var(--bg-surface)",
+                  color: "var(--text-primary)",
+                }}
+              >
+                {s.label}
+              </option>
+            ))}
+          </select>
+        </div>
         <div className="relative">
           <Search
             className="absolute left-3.5 top-1/2 -translate-y-1/2 w-5 h-5 pointer-events-none"

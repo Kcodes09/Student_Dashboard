@@ -3,7 +3,8 @@ import { getServerSession } from "next-auth"
 import { authOptions } from "@/app/lib/auth"
 
 import academicCalendar from "@/lib/data/academic_calendar.json"
-import masterTT from "@/data/mastertt.json"
+import { getServerSemester } from "@/app/lib/timetable/getServerSemester"
+import { getMasterTT } from "@/app/lib/timetable/semesters"
 
 import { generateStudentTT } from "@/app/lib/timetable/generateStudentTT"
 import { computeTotalClassesForCourse, getWeekDayFromDate } from "@/lib/attendance/computeTotalClasses"
@@ -46,6 +47,8 @@ export default async function AttendancePage() {
   if (!session?.user?.email) return null
 
   const email = session.user.email
+  const semester = await getServerSemester()
+  const masterTT = getMasterTT(semester)
 
   /* ---------- TIMETABLE ---------- */
 

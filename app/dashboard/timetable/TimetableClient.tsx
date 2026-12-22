@@ -9,7 +9,8 @@ import TimetableGrid from "@/components/TimetableGrid"
 import MobileTimetable from "@/components/MobileTimetable"
 
 import { generateStudentTT } from "../../lib/timetable/generateStudentTT"
-import { getCdcsForId, isYear1Batch, getYear1Cdcs, parseBitsId, getDelPrefixes } from "@/lib/cdcHelper"
+import { getCdcsForId, isYear1Batch, getYear1Cdcs, parseBitsId, getDelPrefixes, inferSemesterKey } from "@/lib/cdcHelper"
+import { useSemester } from "@/app/components/SemesterProvider"
 
 import { useRouter } from "next/navigation"
 
@@ -37,10 +38,12 @@ const isMobile = () =>
 
 export default function TimetableClient({ master, timetableId, isGuest }: { master: any[], timetableId: string, isGuest?: boolean }) {
   const router = useRouter()
+  const { semesterMeta } = useSemester()
   const [activeCourse, setActiveCourse] = useState<string | null>(null)
   const [courseSearch, setCourseSearch] = useState("")
   const [toast, setToast] = useState<string | null>(null)
   const [cdcHighlights, setCdcHighlights] = useState<string[]>([])
+  const [cdcSemKey, setCdcSemKey] = useState<string>("")
   const [delPrefixes, setDelPrefixes] = useState<string[]>([])
   const [year1Group, setYear1Group] = useState<"group1" | "group2" | null>(null)
   
@@ -61,22 +64,50 @@ export default function TimetableClient({ master, timetableId, isGuest }: { mast
      return parsed?.branches.some(b => b.branch === "Pharmacy") ?? false
   }, [localTimetable?.bitsId])
 
+  // Reset manual CDC semester override when switching active timetable semester or draft
+  useEffect(() => {
+    setCdcSemKey("")
+  }, [semesterMeta.id, localTimetable?.bitsId])
+
+  const effectiveCdcSemKey = useMemo(() => {
+    if (cdcSemKey) return cdcSemKey
+    const parsed = parseBitsId(localTimetable?.bitsId || "")
+    return inferSemesterKey(parsed, semesterMeta.academicYearStart, semesterMeta.term)
+  }, [cdcSemKey, localTimetable?.bitsId, semesterMeta.academicYearStart, semesterMeta.term])
+
   useEffect(() => {
     if (localTimetable?.bitsId) {
       setDelPrefixes(getDelPrefixes(localTimetable.bitsId))
       
-      if (isYear1) {
+      if (isYear1 && !cdcSemKey) {
         const masterCodes = new Set(master.map((c: any) => c.courseCode as string))
-        setCdcHighlights(getYear1Cdcs(localTimetable.bitsId, masterCodes, year1Group ?? undefined))
+        setCdcHighlights(
+          getYear1Cdcs(localTimetable.bitsId, masterCodes, year1Group ?? undefined, semesterMeta.term)
+        )
       } else {
-        const cdcs = getCdcsForId(localTimetable.bitsId)
+        const cdcs = getCdcsForId(
+          localTimetable.bitsId,
+          effectiveCdcSemKey,
+          semesterMeta.academicYearStart,
+          semesterMeta.term
+        )
         setCdcHighlights(cdcs.map((c: any) => c.code))
       }
     } else {
       setCdcHighlights([])
       setDelPrefixes([])
     }
-  }, [localTimetable?.bitsId, isYear1, isBPharm, year1Group, master])
+  }, [
+    localTimetable?.bitsId,
+    isYear1,
+    isBPharm,
+    year1Group,
+    master,
+    cdcSemKey,
+    effectiveCdcSemKey,
+    semesterMeta.academicYearStart,
+    semesterMeta.term,
+  ])
 
   const [mobileView, setMobileView] =
     useState<"TIMETABLE" | "COURSES" | "SECTIONS">("TIMETABLE")
@@ -976,6 +1007,8 @@ export default function TimetableClient({ master, timetableId, isGuest }: { mast
               year1Group={year1Group}
               setYear1Group={setYear1Group}
               isYear1={isYear1 && !isBPharm}
+              cdcSemKey={effectiveCdcSemKey}
+              setCdcSemKey={localTimetable?.bitsId ? setCdcSemKey : undefined}
               idPrefix="mobile-"
             />
           )}
@@ -1009,6 +1042,8 @@ export default function TimetableClient({ master, timetableId, isGuest }: { mast
           year1Group={year1Group}
           setYear1Group={setYear1Group}
           isYear1={isYear1 && !isBPharm}
+          cdcSemKey={effectiveCdcSemKey}
+          setCdcSemKey={localTimetable?.bitsId ? setCdcSemKey : undefined}
           idPrefix="desktop-"
         />
 

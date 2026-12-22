@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import { useRouter } from "next/navigation"
-import master from "@/data/mastertt.json"
+import { useSemester } from "@/app/components/SemesterProvider"
 
 // Types
 export interface LocalTimetable {
@@ -44,6 +44,7 @@ const MSC_BRANCHES = [
 ]
 
 export default function TimetableDashboard({ userEmail, isGuest }: { userEmail?: string | null, isGuest?: boolean }) {
+  const { masterTT: master } = useSemester()
   const router = useRouter()
   const [timetables, setTimetables] = useState<LocalTimetable[]>([])
   const [loading, setLoading] = useState(true)

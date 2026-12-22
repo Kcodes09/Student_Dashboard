@@ -3,7 +3,8 @@
 import { useState, useMemo } from "react"
 import { motion } from "framer-motion"
 import { MapPin, Search, X } from "lucide-react"
-import masterTT from "@/data/mastertt.json"
+import { useSemester } from "@/app/components/SemesterProvider"
+import type { SemesterId } from "@/app/lib/timetable/semesters"
 
 const DAYS = [
   { code: "M", label: "Monday" },
@@ -63,6 +64,7 @@ function getDefaultSlot(): { day: string; hour: number } {
 }
 
 export default function RoomAvailabilityClient() {
+  const { semester, semesters, masterTT, setSemester } = useSemester()
   const initialSlot = useMemo(() => getDefaultSlot(), [])
   const [selectedDay, setSelectedDay] = useState<string>(initialSlot.day)
   const [selectedHour, setSelectedHour] = useState<number>(initialSlot.hour)
@@ -99,7 +101,7 @@ export default function RoomAvailabilityClient() {
       allRooms: Array.from(rooms).sort(),
       occupiedRooms: occupied,
     }
-  }, [])
+  }, [masterTT])
 
   const freeRooms = useMemo(() => {
     const occupiedRightNow =
@@ -141,7 +143,41 @@ export default function RoomAvailabilityClient() {
           boxShadow: "var(--shadow-sm)",
         }}
       >
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label
+              htmlFor="room-semester-select"
+              className="block text-xs font-semibold uppercase tracking-wider mb-1.5"
+              style={{ color: "var(--text-muted)" }}
+            >
+              Semester
+            </label>
+            <select
+              id="room-semester-select"
+              value={semester}
+              onChange={(e) => setSemester(e.target.value as SemesterId)}
+              className="w-full px-4 py-3 rounded-xl border focus:outline-none focus:ring-2 transition-all text-sm cursor-pointer"
+              style={{
+                backgroundColor: "var(--bg-surface)",
+                borderColor: "var(--border-subtle)",
+                color: "var(--text-primary)",
+              }}
+            >
+              {semesters.map((s) => (
+                <option
+                  key={s.id}
+                  value={s.id}
+                  style={{
+                    backgroundColor: "var(--bg-surface)",
+                    color: "var(--text-primary)",
+                  }}
+                >
+                  {s.label}
+                </option>
+              ))}
+            </select>
+          </div>
+
           <div>
             <label
               htmlFor="room-day-select"

@@ -1,6 +1,7 @@
 import { getServerSession } from "next-auth"
 import { authOptions } from "@/app/lib/auth"
-import master from "@/data/mastertt.json"
+import { getServerSemester } from "@/app/lib/timetable/getServerSemester"
+import { getMasterTT } from "@/app/lib/timetable/semesters"
 
 import Navbar from "../../components/Navbar"
 import TimetableClient from "./TimetableClient"
@@ -20,6 +21,8 @@ export default async function TimetablePage({
   }
   
   const params = await searchParams
+  const semester = await getServerSemester()
+  const master = getMasterTT(semester)
 
   return (
     <div className="sticky top-0 bg-[var(--bg-surface)] flex flex-col h-screen overflow-hidden">

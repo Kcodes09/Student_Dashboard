@@ -4,6 +4,8 @@ import { useState } from "react"
 import { signOut } from "next-auth/react"
 import { usePathname } from "next/navigation"
 import { useTheme, TEAMS, TEAM_LABELS } from "@/app/components/ThemeProvider"
+import { useSemester } from "@/app/components/SemesterProvider"
+import type { SemesterId } from "@/app/lib/timetable/semesters"
 import ClashAlert from "./ClashAlert"
 
 interface NavbarProps {
@@ -16,6 +18,7 @@ interface NavbarProps {
 
 export default function Navbar({ user }: NavbarProps) {
   const { theme, toggleTheme, iplMode, toggleIplMode, activeTeam, setActiveTeam } = useTheme()
+  const { semester, semesters, setSemester } = useSemester()
   const [menuOpen, setMenuOpen] = useState(false)
   const pathname = usePathname()
 
@@ -90,7 +93,34 @@ export default function Navbar({ user }: NavbarProps) {
 
 
         {/* RIGHT: DESKTOP */}
-        <div className="hidden md:flex items-center gap-2 lg:gap-4 shrink-0">
+        <div className="hidden md:flex items-center gap-2 lg:gap-3 shrink-0">
+          {/* Semester Selector */}
+          <select
+            aria-label="Select semester"
+            title="Switch active timetable semester"
+            value={semester}
+            onChange={(e) => setSemester(e.target.value as SemesterId)}
+            className="rounded-lg border px-2 py-1.5 text-xs font-medium focus:outline-none focus:ring-2 cursor-pointer"
+            style={{
+              borderColor: "var(--border-subtle)",
+              backgroundColor: "var(--bg-surface)",
+              color: "var(--text-primary)",
+            }}
+          >
+            {semesters.map((s) => (
+              <option
+                key={s.id}
+                value={s.id}
+                style={{
+                  backgroundColor: "var(--bg-surface)",
+                  color: "var(--text-primary)",
+                }}
+              >
+                {s.shortLabel}
+              </option>
+            ))}
+          </select>
+
           <ClashAlert />
           {/* Tour / Info Button */}
           <button
@@ -330,6 +360,47 @@ export default function Navbar({ user }: NavbarProps) {
                     </a>
                   )
                 })}
+              </div>
+
+              {/* MOBILE SEMESTER SELECTOR */}
+              <div
+                className="px-4 py-3 border-t"
+                style={{ borderColor: "var(--border-subtle)" }}
+              >
+                <label
+                  htmlFor="mobile-semester-select"
+                  className="block text-xs font-semibold uppercase tracking-wider mb-1.5"
+                  style={{ color: "var(--text-muted)" }}
+                >
+                  Timetable Semester
+                </label>
+                <select
+                  id="mobile-semester-select"
+                  value={semester}
+                  onChange={(e) => {
+                    setSemester(e.target.value as SemesterId)
+                    setMenuOpen(false)
+                  }}
+                  className="w-full rounded-lg border px-2.5 py-2 text-sm font-medium focus:outline-none focus:ring-2"
+                  style={{
+                    borderColor: "var(--border-subtle)",
+                    backgroundColor: "var(--bg-surface)",
+                    color: "var(--text-primary)",
+                  }}
+                >
+                  {semesters.map((s) => (
+                    <option
+                      key={s.id}
+                      value={s.id}
+                      style={{
+                        backgroundColor: "var(--bg-surface)",
+                        color: "var(--text-primary)",
+                      }}
+                    >
+                      {s.label}
+                    </option>
+                  ))}
+                </select>
               </div>
 
               {/* MOBILE IPL MODE */}

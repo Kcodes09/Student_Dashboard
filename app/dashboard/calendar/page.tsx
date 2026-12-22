@@ -6,7 +6,8 @@ import CalendarGrid from "@/app/components/CalendarGrid"
 
 import calendar from "@/lib/data/academic_calendar.json"
 import officialExams from "@/lib/data/exams_normalized.json"
-import masterTT from "@/data/mastertt.json"
+import { getServerSemester } from "@/app/lib/timetable/getServerSemester"
+import { getMasterTT } from "@/app/lib/timetable/semesters"
 
 import { generateStudentTT } from "@/app/lib/timetable/generateStudentTT"
 import { getCachedTimetable, getCachedExams } from "@/lib/cachedData"
@@ -61,6 +62,9 @@ export default async function CalendarPage() {
     .map(([code]) => normalizeCourseCode(code))
 
   /* -------- CLASSES (UNCHANGED LOGIC) -------- */
+
+  const semester = await getServerSemester()
+  const masterTT = getMasterTT(semester)
 
   const rawSessions = generateStudentTT(
     masterTT,

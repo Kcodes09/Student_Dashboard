@@ -37,9 +37,34 @@ type Props = {
   year1Group?: "group1" | "group2" | null
   setYear1Group?: (g: "group1" | "group2" | null) => void
   isYear1?: boolean
+
+  // Manual CDC semester selector (e.g., 2-2, 3-2)
+  cdcSemKey?: string
+  setCdcSemKey?: (semKey: string) => void
   
   // Tour
   idPrefix?: string
+}
+
+const CDC_YEAR_OPTIONS = [
+  { value: 1, label: "1st Yr" },
+  { value: 2, label: "2nd Yr" },
+  { value: 3, label: "3rd Yr" },
+  { value: 4, label: "4th Yr" },
+]
+
+function parseCdcSemKey(key?: string): { year: number; term: "sem1" | "sem2" } {
+  if (key === "sem1") return { year: 1, term: "sem1" }
+  if (key === "sem2") return { year: 1, term: "sem2" }
+  const match = key?.match(/^year([2-4])_(sem[12])$/)
+  if (match) {
+    return { year: Number(match[1]), term: match[2] as "sem1" | "sem2" }
+  }
+  return { year: 2, term: "sem1" }
+}
+
+function buildCdcSemKey(year: number, term: "sem1" | "sem2"): string {
+  return year === 1 ? term : `year${year}_${term}`
 }
 
 type SortType = "CODE_ASC" | "CODE_DESC" | "NAME" | "CREDITS"
@@ -60,12 +85,26 @@ export default function CourseSidebar({
   year1Group,
   setYear1Group,
   isYear1,
+  cdcSemKey,
+  setCdcSemKey,
   idPrefix = "",
 }: Props) {
   
   const [sortBy, setSortBy] = useState<SortType>("CODE_ASC")
   const [viewMode, setViewMode] = useState<"OTHER" | "CDC" | "DEL" | "HSS" | "YOURS">("CDC")
   const [visibleLimit, setVisibleLimit] = useState(50)
+
+  const courseCodeSet = useMemo(() => new Set(courses.map(c => c.courseCode)), [courses])
+  const matchingCdcCount = useMemo(
+    () => cdcHighlights.filter(code => courseCodeSet.has(code)).length,
+    [cdcHighlights, courseCodeSet]
+  )
+
+  useEffect(() => {
+    if (viewMode === "CDC" && matchingCdcCount === 0 && !setCdcSemKey && courses.length > 0 && !isLoading) {
+      setViewMode("OTHER")
+    }
+  }, [viewMode, matchingCdcCount, setCdcSemKey, courses.length, isLoading])
 
   useEffect(() => {
     setVisibleLimit(50)
@@ -96,8 +135,19 @@ export default function CourseSidebar({
   }, [courses, sortBy])
 
   /* ---------- SEARCH & FILTER ---------- */
+  const isSearching = search.trim().length > 0
+
   const filteredCourses = useMemo(() => {
     let result = sortedCourses
+
+    if (isSearching) {
+      const q = search.trim().toLowerCase()
+      return result.filter(
+        c =>
+          c.courseCode.toLowerCase().includes(q) ||
+          c.courseTitle.toLowerCase().includes(q)
+      )
+    }
 
     const cdcSet = new Set(cdcHighlights)
     if (viewMode === "CDC") {
@@ -120,15 +170,8 @@ export default function CourseSidebar({
       })
     }
 
-    if (!search.trim()) return result
-    const q = search.toLowerCase()
-
-    return result.filter(
-      c =>
-        c.courseCode.toLowerCase().includes(q) ||
-        c.courseTitle.toLowerCase().includes(q)
-    )
-  }, [sortedCourses, search, viewMode, cdcHighlights])
+    return result
+  }, [sortedCourses, search, isSearching, viewMode, cdcHighlights, delPrefixes, selectedSections])
 
   /* ---------- HELPERS ---------- */
 
@@ -436,7 +479,7 @@ export default function CourseSidebar({
       {!isLoading && (
         <div id={`${idPrefix}tour-cdc-toggle`} className="px-4 mb-4 shrink-0">
           <div className="flex bg-[var(--bg-surface-hover)] border border-[var(--border-subtle)] rounded-lg p-1 overflow-x-auto scrollbar-hide gap-0.5">
-            {cdcHighlights.length > 0 && (
+            {(matchingCdcCount > 0 || !!setCdcSemKey) && (
               <button
                 onClick={() => setViewMode("CDC")}
                 className={clsx(
@@ -448,7 +491,7 @@ export default function CourseSidebar({
               >
                 <span>CDCs</span>
                 <span className="h-3.5 w-3.5 rounded-full text-[8px] font-black text-white flex items-center justify-center bg-black/20">
-                  {cdcHighlights.length}
+                  {matchingCdcCount}
                 </span>
               </button>
             )}
@@ -544,20 +587,92 @@ export default function CourseSidebar({
         ) : (
           <>
             {/* CDC HIGHLIGHT SECTION — pinned at top when Smart Fill is active */}
-            {cdcHighlights.length > 0 && viewMode === "CDC" && (() => {
+            {!isSearching && (matchingCdcCount > 0 || !!setCdcSemKey) && viewMode === "CDC" && (() => {
               const cdcCourses = courses.filter(c => cdcHighlights.includes(c.courseCode))
-              if (cdcCourses.length === 0) return null
+              const { year: selectedCdcYear, term: selectedCdcTerm } = parseCdcSemKey(cdcSemKey)
               return (
                 <div className="mb-5">
                   <div
-                    className="flex items-center gap-2 px-2 py-2 rounded-xl mb-2"
+                    className="flex flex-col gap-2 px-2.5 py-2.5 rounded-xl mb-2"
                     style={{ background: "linear-gradient(135deg, rgba(99,102,241,0.1), rgba(129,140,248,0.05))", borderLeft: "3px solid rgb(99,102,241)" }}
                   >
-                    <span className="text-sm">🎓</span>
-                    <div className="flex-1">
-                      <h3 className="text-xs font-bold" style={{ color: "rgb(99,102,241)" }}>Your CDCs</h3>
-                      <p className="text-[10px]" style={{ color: "var(--text-muted)" }}>{cdcCourses.length} compulsory courses</p>
+                    <div className="flex items-center gap-2">
+                      <span className="text-sm">🎓</span>
+                      <div className="flex-1 min-w-0">
+                        <h3 className="text-xs font-bold" style={{ color: "rgb(99,102,241)" }}>
+                          Your CDCs ({selectedCdcYear}-{selectedCdcTerm === "sem1" ? "1" : "2"})
+                        </h3>
+                        <p className="text-[10px]" style={{ color: "var(--text-muted)" }}>
+                          {cdcCourses.length} compulsory course{cdcCourses.length === 1 ? "" : "s"}
+                        </p>
+                      </div>
                     </div>
+
+                    {setCdcSemKey && cdcSemKey && (
+                      <div className="flex items-center gap-1.5">
+                        <select
+                          aria-label="Select CDC year"
+                          value={selectedCdcYear}
+                          onChange={(e) =>
+                            setCdcSemKey(buildCdcSemKey(Number(e.target.value), selectedCdcTerm))
+                          }
+                          className="flex-1 rounded-md border px-2 py-1 text-[11px] font-bold focus:outline-none focus:ring-1 cursor-pointer"
+                          style={{
+                            backgroundColor: "var(--bg-surface)",
+                            borderColor: "rgba(99,102,241,0.35)",
+                            color: "rgb(99,102,241)",
+                          }}
+                        >
+                          {CDC_YEAR_OPTIONS.map((opt) => (
+                            <option
+                              key={opt.value}
+                              value={opt.value}
+                              style={{
+                                backgroundColor: "var(--bg-surface)",
+                                color: "var(--text-primary)",
+                              }}
+                            >
+                              {opt.label}
+                            </option>
+                          ))}
+                        </select>
+
+                        <select
+                          aria-label="Select CDC semester"
+                          value={selectedCdcTerm}
+                          onChange={(e) =>
+                            setCdcSemKey(
+                              buildCdcSemKey(selectedCdcYear, e.target.value as "sem1" | "sem2")
+                            )
+                          }
+                          className="flex-1 rounded-md border px-2 py-1 text-[11px] font-bold focus:outline-none focus:ring-1 cursor-pointer"
+                          style={{
+                            backgroundColor: "var(--bg-surface)",
+                            borderColor: "rgba(99,102,241,0.35)",
+                            color: "rgb(99,102,241)",
+                          }}
+                        >
+                          <option
+                            value="sem1"
+                            style={{
+                              backgroundColor: "var(--bg-surface)",
+                              color: "var(--text-primary)",
+                            }}
+                          >
+                            Sem 1
+                          </option>
+                          <option
+                            value="sem2"
+                            style={{
+                              backgroundColor: "var(--bg-surface)",
+                              color: "var(--text-primary)",
+                            }}
+                          >
+                            Sem 2
+                          </option>
+                        </select>
+                      </div>
+                    )}
                   </div>
                   
                   {/* Year 1 Group Toggle */}
