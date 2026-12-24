@@ -91,8 +91,24 @@ export default function CourseSidebar({
 }: Props) {
   
   const [sortBy, setSortBy] = useState<SortType>("CODE_ASC")
+  const [creditFilter, setCreditFilter] = useState<string>("ALL")
   const [viewMode, setViewMode] = useState<"OTHER" | "CDC" | "DEL" | "HSS" | "YOURS">("CDC")
   const [visibleLimit, setVisibleLimit] = useState(50)
+
+  const creditOptions = useMemo(() => {
+    const vals = new Set<string>()
+    courses.forEach(c => {
+      const val = String(c.credits ?? "").trim()
+      if (val !== "") vals.add(val)
+    })
+    return Array.from(vals).sort((a, b) => Number(a) - Number(b))
+  }, [courses])
+
+  useEffect(() => {
+    if (creditFilter !== "ALL" && !creditOptions.includes(creditFilter)) {
+      setCreditFilter("ALL")
+    }
+  }, [creditFilter, creditOptions])
 
   const courseCodeSet = useMemo(() => new Set(courses.map(c => c.courseCode)), [courses])
   const matchingCdcCount = useMemo(
@@ -108,7 +124,7 @@ export default function CourseSidebar({
 
   useEffect(() => {
     setVisibleLimit(50)
-  }, [search, viewMode])
+  }, [search, viewMode, creditFilter])
 
   /* ---------- SORT ---------- */
   const sortedCourses = useMemo(() => {
@@ -142,11 +158,15 @@ export default function CourseSidebar({
 
     if (isSearching) {
       const q = search.trim().toLowerCase()
-      return result.filter(
+      result = result.filter(
         c =>
           c.courseCode.toLowerCase().includes(q) ||
           c.courseTitle.toLowerCase().includes(q)
       )
+      if (creditFilter !== "ALL") {
+        result = result.filter(c => String(c.credits ?? "").trim() === creditFilter)
+      }
+      return result
     }
 
     const cdcSet = new Set(cdcHighlights)
@@ -170,8 +190,12 @@ export default function CourseSidebar({
       })
     }
 
+    if (creditFilter !== "ALL") {
+      result = result.filter(c => String(c.credits ?? "").trim() === creditFilter)
+    }
+
     return result
-  }, [sortedCourses, search, isSearching, viewMode, cdcHighlights, delPrefixes, selectedSections])
+  }, [sortedCourses, search, isSearching, viewMode, cdcHighlights, delPrefixes, selectedSections, creditFilter])
 
   /* ---------- HELPERS ---------- */
 
@@ -545,35 +569,71 @@ export default function CourseSidebar({
         </div>
       )}
 
-      {/* SORT */}
-      <div className="relative px-4 mb-4 shrink-0">
-        <select
-          value={sortBy}
-          onChange={e => setSortBy(e.target.value as SortType)}
-          className="
-            w-full appearance-none
-            rounded-lg border border-[var(--border-subtle)]
-            bg-[var(--bg-surface)]/60 backdrop-blur-sm
-            px-3 py-2 pr-8
-            text-xs font-medium
-            text-[var(--text-primary)]
-            shadow-sm
-            transition-all
-            hover:bg-[var(--bg-surface-hover)]
-            focus:outline-none
-            focus:ring-2
-            focus:ring-[var(--bg-accent)]
-          "
-        >
-          <option value="CODE_ASC">Sort: Code A–Z</option>
-          <option value="CODE_DESC">Sort: Code Z–A</option>
-          <option value="NAME">Sort: Name</option>
-          <option value="CREDITS">Sort: Credits</option>
-        </select>
+      {/* SORT & CREDITS FILTER */}
+      <div className="px-4 mb-4 shrink-0 flex gap-2">
+        <div className="relative flex-1 min-w-0">
+          <select
+            aria-label="Sort courses"
+            value={sortBy}
+            onChange={e => setSortBy(e.target.value as SortType)}
+            className="
+              w-full appearance-none
+              rounded-lg border border-[var(--border-subtle)]
+              bg-[var(--bg-surface)]/60 backdrop-blur-sm
+              px-2.5 py-2 pr-6
+              text-xs font-medium
+              text-[var(--text-primary)]
+              shadow-sm
+              transition-all
+              hover:bg-[var(--bg-surface-hover)]
+              focus:outline-none
+              focus:ring-2
+              focus:ring-[var(--bg-accent)]
+            "
+          >
+            <option value="CODE_ASC">Sort: A–Z</option>
+            <option value="CODE_DESC">Sort: Z–A</option>
+            <option value="NAME">Sort: Name</option>
+            <option value="CREDITS">Sort: Credits</option>
+          </select>
 
-        <span className="pointer-events-none absolute right-7 top-1/2 -translate-y-1/2 text-[var(--text-muted)] text-xs">
-          ▼
-        </span>
+          <span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[var(--text-muted)] text-[10px]">
+            ▼
+          </span>
+        </div>
+
+        <div className="relative w-28 shrink-0">
+          <select
+            aria-label="Filter by credits"
+            value={creditFilter}
+            onChange={e => setCreditFilter(e.target.value)}
+            className="
+              w-full appearance-none
+              rounded-lg border border-[var(--border-subtle)]
+              bg-[var(--bg-surface)]/60 backdrop-blur-sm
+              px-2.5 py-2 pr-6
+              text-xs font-medium
+              text-[var(--text-primary)]
+              shadow-sm
+              transition-all
+              hover:bg-[var(--bg-surface-hover)]
+              focus:outline-none
+              focus:ring-2
+              focus:ring-[var(--bg-accent)]
+            "
+          >
+            <option value="ALL">All CR</option>
+            {creditOptions.map(cr => (
+              <option key={cr} value={cr}>
+                {cr} CR
+              </option>
+            ))}
+          </select>
+
+          <span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[var(--text-muted)] text-[10px]">
+            ▼
+          </span>
+        </div>
       </div>
 
       {/* COURSE LIST (ONLY THIS SCROLLS) */}
