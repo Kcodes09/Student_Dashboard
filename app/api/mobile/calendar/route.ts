@@ -3,8 +3,7 @@ import { verifyMobileJWT } from "@/lib/verifyMobileJWT";
 import { prisma } from "@/lib/prisma";
 
 import academicCalendar from "@/lib/data/academic_calendar.json";
-import officialExams from "@/lib/data/exams_normalized.json";
-import { getMasterTT } from "@/app/lib/timetable/semesters";
+import { getMasterTT, getOfficialExams, getSemesterMeta } from "@/app/lib/timetable/semesters";
 import { generateStudentTT } from "@/app/lib/timetable/generateStudentTT";
 
 function normalizeCourseCode(code: string) {
@@ -34,7 +33,9 @@ export async function GET(req: Request) {
 
     // Sessions
     const { searchParams } = new URL(req.url);
-    const masterTT = getMasterTT(searchParams.get("semester"));
+    const semesterMeta = getSemesterMeta(searchParams.get("semester"));
+    const masterTT = getMasterTT(semesterMeta.id);
+    const officialExams = getOfficialExams(semesterMeta.id);
     const rawSessions = generateStudentTT(masterTT, selectedSections);
     const sessions = rawSessions.map((s) => ({
         ...s,
@@ -48,7 +49,7 @@ export async function GET(req: Request) {
         )
         .map((e: any) => ({
             courseCode: normalizeCourseCode(e.courseCode),
-            date: `${academicCalendar.year}-${e.date.split("/").reverse().join("-")}`,
+            date: `${semesterMeta.examsYear}-${e.date.split("/").reverse().join("-")}`,
             startTime: e.startTime,
             endTime: e.endTime,
         }));

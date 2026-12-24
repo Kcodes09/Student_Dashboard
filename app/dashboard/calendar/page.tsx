@@ -5,9 +5,8 @@ import Navbar from "@/app/components/Navbar"
 import CalendarGrid from "@/app/components/CalendarGrid"
 
 import calendar from "@/lib/data/academic_calendar.json"
-import officialExams from "@/lib/data/exams_normalized.json"
 import { getServerSemester } from "@/app/lib/timetable/getServerSemester"
-import { getMasterTT } from "@/app/lib/timetable/semesters"
+import { getMasterTT, getOfficialExams, getSemesterMeta } from "@/app/lib/timetable/semesters"
 
 import { generateStudentTT } from "@/app/lib/timetable/generateStudentTT"
 import { getCachedTimetable, getCachedExams } from "@/lib/cachedData"
@@ -64,7 +63,9 @@ export default async function CalendarPage() {
   /* -------- CLASSES (UNCHANGED LOGIC) -------- */
 
   const semester = await getServerSemester()
+  const semesterMeta = getSemesterMeta(semester)
   const masterTT = getMasterTT(semester)
+  const officialExams = getOfficialExams(semester)
 
   const rawSessions = generateStudentTT(
     masterTT,
@@ -89,7 +90,7 @@ export default async function CalendarPage() {
     )
     .map(e => ({
       courseCode: normalizeCourseCode(e.courseCode),
-      date: `2026-${e.date
+      date: `${semesterMeta.examsYear}-${e.date
         .split("/")
         .reverse()
         .join("-")}`,

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { verifyMobileJWT } from "@/lib/verifyMobileJWT";
 import { prisma } from "@/lib/prisma";
-import officialExams from "@/lib/data/exams_normalized.json";
+import { getOfficialExams } from "@/app/lib/timetable/semesters";
 
 function normalizeCourseCode(code: string) {
     return code.replace(/\s+/g, "").toUpperCase();
@@ -47,6 +47,9 @@ export async function GET(req: Request) {
             startTime: e.startTime,
             endTime: e.endTime,
         }));
+
+    const { searchParams } = new URL(req.url);
+    const officialExams = getOfficialExams(searchParams.get("semester"));
 
     const official = (officialExams as any[])
         .filter((e: any) => ttCourses.includes(normalizeCourseCode(e.courseCode)))

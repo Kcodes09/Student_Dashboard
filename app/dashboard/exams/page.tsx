@@ -5,7 +5,8 @@ import { getServerSession } from "next-auth"
 import { redirect } from "next/navigation"
 import { authOptions } from "@/app/lib/auth"
 
-import officialExams from "@/lib/data/exams_normalized.json"
+import { getServerSemester } from "@/app/lib/timetable/getServerSemester"
+import { getOfficialExams, getSemesterMeta } from "@/app/lib/timetable/semesters"
 import academicCalendar from "@/lib/data/academic_calendar.json"
 import { getCachedTimetable, getCachedExams } from "@/lib/cachedData"
 
@@ -90,6 +91,9 @@ export default async function ExamsPage() {
   if (!session?.user?.email) redirect("/login")
 
   const email = session.user.email
+  const semester = await getServerSemester()
+  const semesterMeta = getSemesterMeta(semester)
+  const officialExams = getOfficialExams(semester)
 
   /* ---------- TIMETABLE ---------- */
 
@@ -197,7 +201,7 @@ export default async function ExamsPage() {
           endsems={endsems}
           midsemCalendarDates={midsemCalendarDates}
           compreCalendarDates={compreCalendarDates}
-          academicYear={academicCalendar.year}
+          academicYear={semesterMeta.examsYear}
         />
       </main>
     </>

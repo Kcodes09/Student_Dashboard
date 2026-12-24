@@ -39,7 +39,7 @@ export async function POST(req: Request) {
       // file might not exist or be empty
     }
 
-    const examsFilePath = path.join(process.cwd(), "lib", "data", "exams_normalized.json")
+    const examsFilePath = path.join(process.cwd(), "lib", "data", semesterMeta.examsFileName)
     let existingExams: any[] = []
     try {
       const examsContent = await fs.readFile(examsFilePath, "utf-8")

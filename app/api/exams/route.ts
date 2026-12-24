@@ -3,7 +3,8 @@ import { getServerSession } from "next-auth"
 import { authOptions } from "@/app/lib/auth"
 
 import { NextResponse } from "next/server"
-import exams from "@/lib/data/exams_normalized.json"
+import { getServerSemester } from "@/app/lib/timetable/getServerSemester"
+import { getOfficialExams, getSemesterMeta } from "@/app/lib/timetable/semesters"
 
 type Exam = {
   courseCode: string
@@ -14,13 +15,13 @@ type Exam = {
   endTime: string
 }
 
-function toDateTime(date: string, time: string) {
+function toDateTime(date: string, time: string, year: number) {
   const [day, month] = date.split("/")
   const paddedTime = time.length === 4 ? `0${time}` : time
-  return new Date(`2026-${month}-${day}T${paddedTime}`)
+  return new Date(`${year}-${month}-${day}T${paddedTime}`)
 }
 
-export async function GET() {
+export async function GET(req: Request) {
   try {
     const session = await getServerSession(authOptions)
 
@@ -30,6 +31,12 @@ export async function GET() {
         { status: 401 }
       )
     }
+
+    const { searchParams } = new URL(req.url)
+    const semesterParam = searchParams.get("semester")
+    const semester = semesterParam || (await getServerSemester())
+    const semesterMeta = getSemesterMeta(semester)
+    const exams = getOfficialExams(semesterMeta.id)
 
     // 1️⃣ Load saved timetable
     const tt = await prisma.timetable.findUnique({
@@ -48,8 +55,8 @@ export async function GET() {
         selectedCourses.includes(exam.courseCode)
       )
       .sort((a, b) => {
-        const da = toDateTime(a.date, a.startTime).getTime()
-        const db = toDateTime(b.date, b.startTime).getTime()
+        const da = toDateTime(a.date, a.startTime, semesterMeta.examsYear).getTime()
+        const db = toDateTime(b.date, b.startTime, semesterMeta.examsYear).getTime()
         return da - db
       })
 

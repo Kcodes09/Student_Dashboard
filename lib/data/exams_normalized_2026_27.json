@@ -1,0 +1,4898 @@
+[
+  {
+    "courseCode": "AN F312",
+    "courseTitle": "AIRCRAFT PROPULSION",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "AN F312",
+    "courseTitle": "AIRCRAFT PROPULSION",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "AN F314",
+    "courseTitle": "INTRODUCTION TO FLIGHT",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "AN F314",
+    "courseTitle": "INTRODUCTION TO FLIGHT",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO F215",
+    "courseTitle": "BIOPHYSICS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BIO F215",
+    "courseTitle": "BIOPHYSICS",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIO F241",
+    "courseTitle": "ECOLOGY & ENVIRONMENTAL SCIENCE",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "BIO F241",
+    "courseTitle": "ECOLOGY & ENVIRONMENTAL SCIENCE",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO F242",
+    "courseTitle": "INTRODUCTION TO BIOINFORMATICS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BIO F242",
+    "courseTitle": "INTRODUCTION TO BIOINFORMATICS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIO F243",
+    "courseTitle": "GENETICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BIO F243",
+    "courseTitle": "GENETICS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIO F244",
+    "courseTitle": "INSTRU METHODS OF ANAL",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BIO F244",
+    "courseTitle": "INSTRU METHODS OF ANAL",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO F341",
+    "courseTitle": "DEVELOPMENTAL BIOLOGY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BIO F341",
+    "courseTitle": "DEVELOPMENTAL BIOLOGY",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIO F342",
+    "courseTitle": "IMMUNOLOGY",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BIO F342",
+    "courseTitle": "IMMUNOLOGY",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO F413",
+    "courseTitle": "MOLECULAR BIO OF CELL",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BIO F413",
+    "courseTitle": "MOLECULAR BIO OF CELL",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO F417",
+    "courseTitle": "BIOMOLECULAR MODELING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BIO F417",
+    "courseTitle": "BIOMOLECULAR MODELING",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO F451",
+    "courseTitle": "BIOPROCESS TECHNOLOGY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BIO F451",
+    "courseTitle": "BIOPROCESS TECHNOLOGY",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO G523",
+    "courseTitle": "ADV & APPLIED MICROBIO",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BIO G523",
+    "courseTitle": "ADV & APPLIED MICROBIO",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIO G542",
+    "courseTitle": "ADVANCED CELL AND MOLECULAR BIOLOGY",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "BIO G542",
+    "courseTitle": "ADVANCED CELL AND MOLECULAR BIOLOGY",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIO G570",
+    "courseTitle": "RECENT DEVELOPMENTS IN BIOLOGY",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BIO G570",
+    "courseTitle": "RECENT DEVELOPMENTS IN BIOLOGY",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO G643",
+    "courseTitle": "PLANT BIOTECHNOLOGY",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "BIO G643",
+    "courseTitle": "PLANT BIOTECHNOLOGY",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIO U101",
+    "courseTitle": "INTRO TO BIO SCIENCES",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BIO U101",
+    "courseTitle": "INTRO TO BIO SCIENCES",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BIO U141",
+    "courseTitle": "ECOLOGY EVOLUTION & ENVIR SUST",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "BIO U141",
+    "courseTitle": "ECOLOGY EVOLUTION & ENVIR SUST",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BIOT F422",
+    "courseTitle": "NANOBIOTECHOLOG Y",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BIOT F422",
+    "courseTitle": "NANOBIOTECHOLOG Y",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BITS E661",
+    "courseTitle": "RESEARCH METHODOLOGY I",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BITS E661",
+    "courseTitle": "RESEARCH METHODOLOGY I",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F219",
+    "courseTitle": "PROCESS ENGINEERING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BITS F219",
+    "courseTitle": "PROCESS ENGINEERING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BITS F225",
+    "courseTitle": "ENVIRONMENTAL STUDIES",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS F225",
+    "courseTitle": "ENVIRONMENTAL STUDIES",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F235",
+    "courseTitle": "DIGITAL FUNDAMENTALS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BITS F235",
+    "courseTitle": "DIGITAL FUNDAMENTALS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BITS F312",
+    "courseTitle": "NEURAL NETWORKS AND FUZZY LOGIC",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BITS F312",
+    "courseTitle": "NEURAL NETWORKS AND FUZZY LOGIC",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F314",
+    "courseTitle": "GAME THEORY AND ITS APPLICATIONS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS F314",
+    "courseTitle": "GAME THEORY AND ITS APPLICATIONS",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F330",
+    "courseTitle": "NEGOTIATION SKILLS AND TECHNIQ",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BITS F330",
+    "courseTitle": "NEGOTIATION SKILLS AND TECHNIQ",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BITS F364",
+    "courseTitle": "HUMAN COMPUTER INTERACTION",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BITS F364",
+    "courseTitle": "HUMAN COMPUTER INTERACTION",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BITS F385",
+    "courseTitle": "INTRO TO GENDER STUDIES",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS F385",
+    "courseTitle": "INTRO TO GENDER STUDIES",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F386",
+    "courseTitle": "QUANTUM INFO & COMPUTING",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS F386",
+    "courseTitle": "QUANTUM INFO & COMPUTING",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F415",
+    "courseTitle": "INTRODUCTION TO MEMS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BITS F415",
+    "courseTitle": "INTRODUCTION TO MEMS",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F417",
+    "courseTitle": "MICRO-FLUIDICS & ITS APP",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS F417",
+    "courseTitle": "MICRO-FLUIDICS & ITS APP",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F418",
+    "courseTitle": "INTRO TO BIOMEDICAL ENGG",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS F418",
+    "courseTitle": "INTRO TO BIOMEDICAL ENGG",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F427",
+    "courseTitle": "DIGITAL MARKETING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BITS F427",
+    "courseTitle": "DIGITAL MARKETING",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F428",
+    "courseTitle": "ESSENTIALS OF STRATE MGT",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BITS F428",
+    "courseTitle": "ESSENTIALS OF STRATE MGT",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F463",
+    "courseTitle": "CRYPTOGRAPHY",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BITS F463",
+    "courseTitle": "CRYPTOGRAPHY",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F464",
+    "courseTitle": "MACHINE LEARNING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "BITS F464",
+    "courseTitle": "MACHINE LEARNING",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS F471",
+    "courseTitle": "INTRODUCTION TO LARGE LANGUAGE MODELS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS F471",
+    "courseTitle": "INTRODUCTION TO LARGE LANGUAGE MODELS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS U103",
+    "courseTitle": "ENGG DESIGN & PROTOTYPING",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "BITS U103",
+    "courseTitle": "ENGG DESIGN & PROTOTYPING",
+    "type": "ENDSEM",
+    "date": "14/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "BITS U104",
+    "courseTitle": "FOUND OF MEASUREMENT & EXPT",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "BITS U219",
+    "courseTitle": "PROCESS ENGINEERING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "BITS U219",
+    "courseTitle": "PROCESS ENGINEERING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "BITS U433",
+    "courseTitle": "Supply Chain Analytics",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "BITS U433",
+    "courseTitle": "Supply Chain Analytics",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE F241",
+    "courseTitle": "ANALYSIS OF STRUCTURES",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CE F241",
+    "courseTitle": "ANALYSIS OF STRUCTURES",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE F242",
+    "courseTitle": "CONSTRUCTION PLANNING & TECH",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CE F242",
+    "courseTitle": "CONSTRUCTION PLANNING & TECH",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE F243",
+    "courseTitle": "SOIL MECHANICS",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CE F243",
+    "courseTitle": "SOIL MECHANICS",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CE F244",
+    "courseTitle": "HIGHWAY ENGINEERING",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CE F244",
+    "courseTitle": "HIGHWAY ENGINEERING",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CE F321",
+    "courseTitle": "ENGINEERING HYDROLOGY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CE F321",
+    "courseTitle": "ENGINEERING HYDROLOGY",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CE F342",
+    "courseTitle": "WATER & WASTEWATER TREAT",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CE F342",
+    "courseTitle": "WATER & WASTEWATER TREAT",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE F343",
+    "courseTitle": "DESIGN OF STEEL STRUCTURES",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CE F343",
+    "courseTitle": "DESIGN OF STEEL STRUCTURES",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE F423",
+    "courseTitle": "GREEN BUILD & ENER CONSE",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CE F423",
+    "courseTitle": "GREEN BUILD & ENER CONSE",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE F425",
+    "courseTitle": "AIRPORT RAIL & WATERWAYS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CE F425",
+    "courseTitle": "AIRPORT RAIL & WATERWAYS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CE F426",
+    "courseTitle": "GEOSYN & REIN SOIL STR",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CE F426",
+    "courseTitle": "GEOSYN & REIN SOIL STR",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CE F428",
+    "courseTitle": "EARTHQUAKE RES DES & CON",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CE F428",
+    "courseTitle": "EARTHQUAKE RES DES & CON",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE F435",
+    "courseTitle": "INTRODUCTION TO FEM",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CE F435",
+    "courseTitle": "INTRODUCTION TO FEM",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CE G612",
+    "courseTitle": "ADVANCED STEEL STRUCTURE",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CE G612",
+    "courseTitle": "ADVANCED STEEL STRUCTURE",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE G613",
+    "courseTitle": "ADV CONCRETE STRUCTURES",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CE G613",
+    "courseTitle": "ADV CONCRETE STRUCTURES",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE G615",
+    "courseTitle": "EARTHQUAKE ENGINEERING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CE G615",
+    "courseTitle": "EARTHQUAKE ENGINEERING",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CE U141",
+    "courseTitle": "GEOMATICS & DIGITAL MAP TECH",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CE U141",
+    "courseTitle": "GEOMATICS & DIGITAL MAP TECH",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHE F241",
+    "courseTitle": "HEAT TRANSFER",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CHE F241",
+    "courseTitle": "HEAT TRANSFER",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHE F242",
+    "courseTitle": "NUM METHOD FOR CHEM ENGG",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CHE F242",
+    "courseTitle": "NUM METHOD FOR CHEM ENGG",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHE F243",
+    "courseTitle": "MATERIAL SCIENCE & ENGINEERING",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CHE F243",
+    "courseTitle": "MATERIAL SCIENCE & ENGINEERING",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHE F244",
+    "courseTitle": "SEPARATION PROCESSES I",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CHE F244",
+    "courseTitle": "SEPARATION PROCESSES I",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHE F317",
+    "courseTitle": "ENERGY SYSTEMS ENGINEERING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CHE F317",
+    "courseTitle": "ENERGY SYSTEMS ENGINEERING",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHE F342",
+    "courseTitle": "PROCESS DYN & CONTROL",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CHE F342",
+    "courseTitle": "PROCESS DYN & CONTROL",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHE F343",
+    "courseTitle": "PROCESS DES PRINCIPLE II",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CHE F343",
+    "courseTitle": "PROCESS DES PRINCIPLE II",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHE F421",
+    "courseTitle": "BIOCHEMICAL ENGINEERING",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CHE F421",
+    "courseTitle": "BIOCHEMICAL ENGINEERING",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHE F433",
+    "courseTitle": "CORROSION ENGINEERING",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CHE F433",
+    "courseTitle": "CORROSION ENGINEERING",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHE G617",
+    "courseTitle": "PETROLEUM REFINERY ENGINEERING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CHE G617",
+    "courseTitle": "PETROLEUM REFINERY ENGINEERING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHE U140",
+    "courseTitle": "PROCESS CALC & THERMODYNAMICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CHE U140",
+    "courseTitle": "PROCESS CALC & THERMODYNAMICS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHE U141",
+    "courseTitle": "CHEMICAL PROCESS CALCULATIONS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CHE U141",
+    "courseTitle": "CHEMICAL PROCESS CALCULATIONS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHEM F241",
+    "courseTitle": "INORGANIC CHEMISTRY II",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CHEM F241",
+    "courseTitle": "INORGANIC CHEMISTRY II",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHEM F243",
+    "courseTitle": "ORGANIC CHEMISTRY II",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CHEM F243",
+    "courseTitle": "ORGANIC CHEMISTRY II",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM F244",
+    "courseTitle": "PHYSICAL CHEMISTRY III",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CHEM F244",
+    "courseTitle": "PHYSICAL CHEMISTRY III",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHEM F314",
+    "courseTitle": "CHEMICAL SYNTHESIS OF PEPTIDES AND PROTEINS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CHEM F314",
+    "courseTitle": "CHEMICAL SYNTHESIS OF PEPTIDES AND PROTEINS",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM F327",
+    "courseTitle": "ELECTROCHEM FUNDA & APPL",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CHEM F327",
+    "courseTitle": "ELECTROCHEM FUNDA & APPL",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM F342",
+    "courseTitle": "ORGANIC CHEMISTRY IV",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CHEM F342",
+    "courseTitle": "ORGANIC CHEMISTRY IV",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM F343",
+    "courseTitle": "INORGANIC CHEMISTRY III",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CHEM F343",
+    "courseTitle": "INORGANIC CHEMISTRY III",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHEM F412",
+    "courseTitle": "PHOTOCHEM & LASER SPECTR",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CHEM F412",
+    "courseTitle": "PHOTOCHEM & LASER SPECTR",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM F414",
+    "courseTitle": "BIO & CHEMICAL SENSORS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CHEM F414",
+    "courseTitle": "BIO & CHEMICAL SENSORS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM G551",
+    "courseTitle": "ADV ORGANIC CHEMISTRY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CHEM G551",
+    "courseTitle": "ADV ORGANIC CHEMISTRY",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CHEM G552",
+    "courseTitle": "ADVANCED INORGANIC CHEMISTRY",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CHEM G552",
+    "courseTitle": "ADVANCED INORGANIC CHEMISTRY",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM U101",
+    "courseTitle": "ATM STR BONDING & SPECTROSCOPY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CHEM U101",
+    "courseTitle": "ATM STR BONDING & SPECTROSCOPY",
+    "type": "ENDSEM",
+    "date": "14/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CHEM U141",
+    "courseTitle": "FUNDA OF INORGANIC CHEM",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CHEM U141",
+    "courseTitle": "FUNDA OF INORGANIC CHEM",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F211",
+    "courseTitle": "DATA STRUCTURES & ALGO",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CS F211",
+    "courseTitle": "DATA STRUCTURES & ALGO",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F212",
+    "courseTitle": "DATA BASE SYSTEMS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CS F212",
+    "courseTitle": "DATA BASE SYSTEMS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F213",
+    "courseTitle": "OBJECT ORIENTED PROG",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F213",
+    "courseTitle": "OBJECT ORIENTED PROG",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F303",
+    "courseTitle": "COMPUTER NETWORKS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CS F303",
+    "courseTitle": "COMPUTER NETWORKS",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F316",
+    "courseTitle": "QUANTUM ARCHITECTURE AND PROGRAMMING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CS F316",
+    "courseTitle": "QUANTUM ARCHITECTURE AND PROGRAMMING",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F317",
+    "courseTitle": "REINFORCEMENT LEARNING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CS F317",
+    "courseTitle": "REINFORCEMENT LEARNING",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F342",
+    "courseTitle": "COMPUTER ARCHITECTURE",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CS F342",
+    "courseTitle": "COMPUTER ARCHITECTURE",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F351",
+    "courseTitle": "THEORY OF COMPUTATION",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CS F351",
+    "courseTitle": "THEORY OF COMPUTATION",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F363",
+    "courseTitle": "COMPILER CONSTRUCTION",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CS F363",
+    "courseTitle": "COMPILER CONSTRUCTION",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F364",
+    "courseTitle": "DESIGN & ANAL OF ALGO",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CS F364",
+    "courseTitle": "DESIGN & ANAL OF ALGO",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F372",
+    "courseTitle": "OPERATING SYSTEMS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F372",
+    "courseTitle": "OPERATING SYSTEMS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F402",
+    "courseTitle": "COMPUTATIONAL GEOMETRY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F402",
+    "courseTitle": "COMPUTATIONAL GEOMETRY",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F413",
+    "courseTitle": "INTERNETWORKING TECH",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CS F413",
+    "courseTitle": "INTERNETWORKING TECH",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F415",
+    "courseTitle": "DATA MINING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CS F415",
+    "courseTitle": "DATA MINING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS F432",
+    "courseTitle": "BRAIN-INSPIRED DEEP LEARNING",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F432",
+    "courseTitle": "BRAIN-INSPIRED DEEP LEARNING",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F433",
+    "courseTitle": "COMPUTATIONAL NEUROSCIENCE",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F433",
+    "courseTitle": "COMPUTATIONAL NEUROSCIENCE",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F435",
+    "courseTitle": "CYBER SECURITY ANAL & FORENSIC",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F435",
+    "courseTitle": "CYBER SECURITY ANAL & FORENSIC",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F437",
+    "courseTitle": "GENERATIVE ARTIFICIAL INTELLIGENCE",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS F437",
+    "courseTitle": "GENERATIVE ARTIFICIAL INTELLIGENCE",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS F441",
+    "courseTitle": "SEL TOPICS FROM COMP SC",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "CS F441",
+    "courseTitle": "SEL TOPICS FROM COMP SC",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS G513",
+    "courseTitle": "NETWORK SECURITY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CS G513",
+    "courseTitle": "NETWORK SECURITY",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS G523",
+    "courseTitle": "SOFTWARE FOR EMBEDDED SYS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "CS G523",
+    "courseTitle": "SOFTWARE FOR EMBEDDED SYS",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS G524",
+    "courseTitle": "ADV COMPUTER ARCHITECTURE",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CS G524",
+    "courseTitle": "ADV COMPUTER ARCHITECTURE",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS G527",
+    "courseTitle": "CLOUD COMPUTING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CS G527",
+    "courseTitle": "CLOUD COMPUTING",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "CS U111",
+    "courseTitle": "COMPUTL THINKING & PROGRAMMING",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "CS U111",
+    "courseTitle": "COMPUTL THINKING & PROGRAMMING",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "CS U141",
+    "courseTitle": "DISCRETE STRUCT FOR COMP SCI",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "CS U141",
+    "courseTitle": "DISCRETE STRUCT FOR COMP SCI",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECE F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ECE F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECE F242",
+    "courseTitle": "CONTROL SYSTEMS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECE F242",
+    "courseTitle": "CONTROL SYSTEMS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECE F243",
+    "courseTitle": "SIGNALS & SYSTEMS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECE F243",
+    "courseTitle": "SIGNALS & SYSTEMS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECE F244",
+    "courseTitle": "MICROELECTRONIC CIRCUITS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ECE F244",
+    "courseTitle": "MICROELECTRONIC CIRCUITS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECE F341",
+    "courseTitle": "ANALOG ELECTRONICS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ECE F341",
+    "courseTitle": "ANALOG ELECTRONICS",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECE F343",
+    "courseTitle": "COMMUNICATION NETWORKS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ECE F343",
+    "courseTitle": "COMMUNICATION NETWORKS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECE F344",
+    "courseTitle": "INFO THEORY & CODING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ECE F344",
+    "courseTitle": "INFO THEORY & CODING",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECE F423",
+    "courseTitle": "ELECT MATERIAL DES & SIMUL LAB",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ECE F423",
+    "courseTitle": "ELECT MATERIAL DES & SIMUL LAB",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECON F211",
+    "courseTitle": "PRINCIPLES OF ECONOMICS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECON F211",
+    "courseTitle": "PRINCIPLES OF ECONOMICS",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F212",
+    "courseTitle": "FUNDA OF FIN AND ACCOUNT",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ECON F212",
+    "courseTitle": "FUNDA OF FIN AND ACCOUNT",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F241",
+    "courseTitle": "ECONOMETRIC METHODS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ECON F241",
+    "courseTitle": "ECONOMETRIC METHODS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECON F242",
+    "courseTitle": "MICROECONOMICS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECON F242",
+    "courseTitle": "MICROECONOMICS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F243",
+    "courseTitle": "MACROECONOMICS",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ECON F243",
+    "courseTitle": "MACROECONOMICS",
+    "type": "ENDSEM",
+    "date": "14/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F244",
+    "courseTitle": "ECONOMIC OF GROWTH & DEV",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECON F244",
+    "courseTitle": "ECONOMIC OF GROWTH & DEV",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F315",
+    "courseTitle": "FINANCIAL MANAGEMENT",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECON F315",
+    "courseTitle": "FINANCIAL MANAGEMENT",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F341",
+    "courseTitle": "PUBLIC FIN THEO & POLICY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ECON F341",
+    "courseTitle": "PUBLIC FIN THEO & POLICY",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F342",
+    "courseTitle": "APPLIED ECONOMETRICS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ECON F342",
+    "courseTitle": "APPLIED ECONOMETRICS",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECON F343",
+    "courseTitle": "ECONOMIC ANAL OF PUB POL",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECON F343",
+    "courseTitle": "ECONOMIC ANAL OF PUB POL",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F354",
+    "courseTitle": "DERIVATIVES & RISK MGMT",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ECON F354",
+    "courseTitle": "DERIVATIVES & RISK MGMT",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F355",
+    "courseTitle": "BUSS ANAL & VALUATION",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ECON F355",
+    "courseTitle": "BUSS ANAL & VALUATION",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ECON F411",
+    "courseTitle": "PROJECT APPRAISAL",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ECON F411",
+    "courseTitle": "PROJECT APPRAISAL",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ECON F412",
+    "courseTitle": "SECUR ANAL & PORTFOL MGT",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ECON F412",
+    "courseTitle": "SECUR ANAL & PORTFOL MGT",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "EEE F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE F242",
+    "courseTitle": "CONTROL SYSTEMS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "EEE F242",
+    "courseTitle": "CONTROL SYSTEMS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE F243",
+    "courseTitle": "SIGNALS & SYSTEMS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "EEE F243",
+    "courseTitle": "SIGNALS & SYSTEMS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE F244",
+    "courseTitle": "MICROELECTRONIC CIRCUITS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE F244",
+    "courseTitle": "MICROELECTRONIC CIRCUITS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE F312",
+    "courseTitle": "POWER SYSTEMS",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE F312",
+    "courseTitle": "POWER SYSTEMS",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE F341",
+    "courseTitle": "ANALOG ELECTRONICS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "EEE F341",
+    "courseTitle": "ANALOG ELECTRONICS",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE F342",
+    "courseTitle": "POWER ELECTRONICS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE F342",
+    "courseTitle": "POWER ELECTRONICS",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE F423",
+    "courseTitle": "ELECT MATERIAL DES & SIMUL LAB",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "EEE F423",
+    "courseTitle": "ELECT MATERIAL DES & SIMUL LAB",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE F424",
+    "courseTitle": "SMART GRID FOR SUSTAINABLE ENERGY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "EEE F424",
+    "courseTitle": "SMART GRID FOR SUSTAINABLE ENERGY",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE F437",
+    "courseTitle": "SEMICONDUCTOR FABRICATION TECHNOLOGY",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "EEE F437",
+    "courseTitle": "SEMICONDUCTOR FABRICATION TECHNOLOGY",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE F474",
+    "courseTitle": "ANTENNA THEORY AND DESIGN",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "EEE F474",
+    "courseTitle": "ANTENNA THEORY AND DESIGN",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE F477",
+    "courseTitle": "MODELING OF FIELD-EFFECT NANO DEVICES",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "EEE F477",
+    "courseTitle": "MODELING OF FIELD-EFFECT NANO DEVICES",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE G513",
+    "courseTitle": "MACHINE LEARNING FOR ELECTRONICS ENGINEERS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "EEE G513",
+    "courseTitle": "MACHINE LEARNING FOR ELECTRONICS ENGINEERS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE G523",
+    "courseTitle": "Processor Architecture and Design",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE G523",
+    "courseTitle": "Processor Architecture and Design",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE G525",
+    "courseTitle": "Wireless Communication Systems",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "EEE G525",
+    "courseTitle": "Wireless Communication Systems",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE G526",
+    "courseTitle": "Lightwave Engineering",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE G526",
+    "courseTitle": "Lightwave Engineering",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE G540",
+    "courseTitle": "Advanced Control Techniques for Power Converters and Drives",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "EEE G540",
+    "courseTitle": "Advanced Control Techniques for Power Converters and Drives",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE G547",
+    "courseTitle": "DEVICE DRIVERS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE G547",
+    "courseTitle": "DEVICE DRIVERS",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE G552",
+    "courseTitle": "SOLID STATE DRIVES",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE G552",
+    "courseTitle": "SOLID STATE DRIVES",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EEE U111",
+    "courseTitle": "ELECTRICAL SCIENCES",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "EEE U111",
+    "courseTitle": "ELECTRICAL SCIENCES",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "EEE U141",
+    "courseTitle": "DIGITAL DESIGN",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EEE U141",
+    "courseTitle": "DIGITAL DESIGN",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "EF U211",
+    "courseTitle": "PRINCIPLES OF ECONOMICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "EF U211",
+    "courseTitle": "PRINCIPLES OF ECONOMICS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ENVS F221",
+    "courseTitle": "WAT & WASTE WAT TREAT",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ENVS F221",
+    "courseTitle": "WAT & WASTE WAT TREAT",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ENVS F222",
+    "courseTitle": "TRANS PHEN FOR ENVI SYS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ENVS F222",
+    "courseTitle": "TRANS PHEN FOR ENVI SYS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ENVS F223",
+    "courseTitle": "MAT SCI & ENG FOR SUSTAIN",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ENVS F223",
+    "courseTitle": "MAT SCI & ENG FOR SUSTAIN",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ENVS F224",
+    "courseTitle": "SAMP & ANA TECH FOR POLL",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ENVS F224",
+    "courseTitle": "SAMP & ANA TECH FOR POLL",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ENVS F332",
+    "courseTitle": "ENERGY TRANSITION AND STORAGE",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ENVS F332",
+    "courseTitle": "ENERGY TRANSITION AND STORAGE",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "FIN F311",
+    "courseTitle": "DERIVATIVES & RISK MGMT",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "FIN F311",
+    "courseTitle": "DERIVATIVES & RISK MGMT",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "FIN F313",
+    "courseTitle": "SECUR ANAL & PORTFOL MGT",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "FIN F313",
+    "courseTitle": "SECUR ANAL & PORTFOL MGT",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "FIN F315",
+    "courseTitle": "FINANCIAL MANAGEMENT",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "FIN F315",
+    "courseTitle": "FINANCIAL MANAGEMENT",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "FIN F414",
+    "courseTitle": "FINANCIAL RISK ANALYTICS AND MANAGEMENT",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "FIN F414",
+    "courseTitle": "FINANCIAL RISK ANALYTICS AND MANAGEMENT",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "GS F212",
+    "courseTitle": "ENVIRON DEV & CLIMATE",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "GS F212",
+    "courseTitle": "ENVIRON DEV & CLIMATE",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "GS F223",
+    "courseTitle": "INTRO TO MASS COMM",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "GS F223",
+    "courseTitle": "INTRO TO MASS COMM",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "GS F232",
+    "courseTitle": "INTRODUCTORY PSYCHOLOGY",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "GS F232",
+    "courseTitle": "INTRODUCTORY PSYCHOLOGY",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "GS F233",
+    "courseTitle": "PUBLIC POLICY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "GS F233",
+    "courseTitle": "PUBLIC POLICY",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "GS F321",
+    "courseTitle": "MASS MEDIA & CONTENT DES",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "GS F321",
+    "courseTitle": "MASS MEDIA & CONTENT DES",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "GS F322",
+    "courseTitle": "CRITI ANAL OF LIT & CINE",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "GS F322",
+    "courseTitle": "CRITI ANAL OF LIT & CINE",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "GS F326",
+    "courseTitle": "CREATIVE THINKING",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "GS F326",
+    "courseTitle": "CREATIVE THINKING",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "GS F342",
+    "courseTitle": "COMPUTER MEDIATED COMM",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "GS F342",
+    "courseTitle": "COMPUTER MEDIATED COMM",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "GS F345",
+    "courseTitle": "CONSTITUTION OF INDIA",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "GS F345",
+    "courseTitle": "CONSTITUTION OF INDIA",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F210",
+    "courseTitle": "INTRODUCTION TO DIGITAL HUMANITIES",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F210",
+    "courseTitle": "INTRODUCTION TO DIGITAL HUMANITIES",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F213",
+    "courseTitle": "INTRODUCTION TO HEALTH HUMANITIES",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F213",
+    "courseTitle": "INTRODUCTION TO HEALTH HUMANITIES",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F222",
+    "courseTitle": "LINGUISTICS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F222",
+    "courseTitle": "LINGUISTICS",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F235",
+    "courseTitle": "INTRODUCTORY PHILOSOPHY",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "HSS F235",
+    "courseTitle": "INTRODUCTORY PHILOSOPHY",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F242",
+    "courseTitle": "INTRODUCTION TO PHONOLOGY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "HSS F242",
+    "courseTitle": "INTRODUCTION TO PHONOLOGY",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F243",
+    "courseTitle": "INTRODUCTION TO CRITICAL PEDAGOGY",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "HSS F243",
+    "courseTitle": "INTRODUCTION TO CRITICAL PEDAGOGY",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F246",
+    "courseTitle": "PHILOSOPHY OF NAGARJUNA",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F246",
+    "courseTitle": "PHILOSOPHY OF NAGARJUNA",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F316",
+    "courseTitle": "POP LITER & CULT OF S ASIA",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "HSS F316",
+    "courseTitle": "POP LITER & CULT OF S ASIA",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F317",
+    "courseTitle": "INTRO TO GLOBALIZATION",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F317",
+    "courseTitle": "INTRO TO GLOBALIZATION",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F318",
+    "courseTitle": "INTRO TO ANTHROPOLOGY",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "HSS F318",
+    "courseTitle": "INTRO TO ANTHROPOLOGY",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F332",
+    "courseTitle": "CINEMATIC ART",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "HSS F332",
+    "courseTitle": "CINEMATIC ART",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F338",
+    "courseTitle": "COMPARATIVE INDIAN LIT",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "HSS F338",
+    "courseTitle": "COMPARATIVE INDIAN LIT",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F352",
+    "courseTitle": "TECHNOLOGY, WORK & SOCIETY",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "HSS F352",
+    "courseTitle": "TECHNOLOGY, WORK & SOCIETY",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F361",
+    "courseTitle": "URBAN POLICY AND GOVERNANCE",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F361",
+    "courseTitle": "URBAN POLICY AND GOVERNANCE",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F363",
+    "courseTitle": "DISASTER AND DEVELOPMENT",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "HSS F363",
+    "courseTitle": "DISASTER AND DEVELOPMENT",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F372",
+    "courseTitle": "INTRODUCTION TO SOCIAL PSYCHOLOGY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "HSS F372",
+    "courseTitle": "INTRODUCTION TO SOCIAL PSYCHOLOGY",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F384",
+    "courseTitle": "INDIAN NATIONAL MOVEMENT",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F384",
+    "courseTitle": "INDIAN NATIONAL MOVEMENT",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "HSS F385",
+    "courseTitle": "MENTAL HEALTH LITERACY FOR YOUTH",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "HSS F385",
+    "courseTitle": "MENTAL HEALTH LITERACY FOR YOUTH",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "HSS F386",
+    "courseTitle": "OCEAN HUMANITIES",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "HSS F386",
+    "courseTitle": "OCEAN HUMANITIES",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "INSTR F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "INSTR F241",
+    "courseTitle": "MICROPROC & INTERFACING",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "INSTR F242",
+    "courseTitle": "CONTROL SYSTEMS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "INSTR F242",
+    "courseTitle": "CONTROL SYSTEMS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "INSTR F243",
+    "courseTitle": "SIGNALS & SYSTEMS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "INSTR F243",
+    "courseTitle": "SIGNALS & SYSTEMS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "INSTR F244",
+    "courseTitle": "MICROELECTRONIC CIRCUITS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "INSTR F244",
+    "courseTitle": "MICROELECTRONIC CIRCUITS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "INSTR F341",
+    "courseTitle": "ANALOG ELECTRONICS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "INSTR F341",
+    "courseTitle": "ANALOG ELECTRONICS",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "INSTR F342",
+    "courseTitle": "POWER ELECTRONICS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "INSTR F342",
+    "courseTitle": "POWER ELECTRONICS",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "INSTR F343",
+    "courseTitle": "INDUS INSTRUMENT & CONT",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "INSTR F343",
+    "courseTitle": "INDUS INSTRUMENT & CONT",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "INSTR F423",
+    "courseTitle": "ELECT MATERIAL DES & SIMUL LAB",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "INSTR F423",
+    "courseTitle": "ELECT MATERIAL DES & SIMUL LAB",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MAC F241",
+    "courseTitle": "NUMERICAL ANALYSIS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MAC F241",
+    "courseTitle": "NUMERICAL ANALYSIS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MAC F242",
+    "courseTitle": "DATA STRUCTURES & ALGORITHMS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MAC F242",
+    "courseTitle": "DATA STRUCTURES & ALGORITHMS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MAC F243",
+    "courseTitle": "NUMERICAL OPTIMIZATION",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MAC F243",
+    "courseTitle": "NUMERICAL OPTIMIZATION",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MAC F244",
+    "courseTitle": "STOCHASTIC CALCU & APP TO FIN",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MAC F244",
+    "courseTitle": "STOCHASTIC CALCU & APP TO FIN",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MAC F341",
+    "courseTitle": "DESIGN & ANALYSIS OF ALGORITHM",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MAC F341",
+    "courseTitle": "DESIGN & ANALYSIS OF ALGORITHM",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MAC F342",
+    "courseTitle": "COMPUTATION PARTIAL DIFF EQUAT",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "MAC F342",
+    "courseTitle": "COMPUTATION PARTIAL DIFF EQUAT",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F102",
+    "courseTitle": "LIN ALGEB & COMP VARIA",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH F102",
+    "courseTitle": "LIN ALGEB & COMP VARIA",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F112",
+    "courseTitle": "MATHEMATICS II",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH F112",
+    "courseTitle": "MATHEMATICS II",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F113",
+    "courseTitle": "PROBABILITY AND STATISTICS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH F113",
+    "courseTitle": "PROBABILITY AND STATISTICS",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F231",
+    "courseTitle": "NUMBER THEORY",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MATH F231",
+    "courseTitle": "NUMBER THEORY",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F241",
+    "courseTitle": "MATHEMATICAL METHODS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MATH F241",
+    "courseTitle": "MATHEMATICAL METHODS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F242",
+    "courseTitle": "OPERATIONS RESEARCH",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MATH F242",
+    "courseTitle": "OPERATIONS RESEARCH",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F243",
+    "courseTitle": "GRAPHS AND NETWORKS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH F243",
+    "courseTitle": "GRAPHS AND NETWORKS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F244",
+    "courseTitle": "MEASURE & INTEGRATION",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH F244",
+    "courseTitle": "MEASURE & INTEGRATION",
+    "type": "ENDSEM",
+    "date": "14/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F314",
+    "courseTitle": "ALGEBRA-II",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "MATH F314",
+    "courseTitle": "ALGEBRA-II",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F341",
+    "courseTitle": "INTRO TO FUNCTIONAL ANAL",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "MATH F341",
+    "courseTitle": "INTRO TO FUNCTIONAL ANAL",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F342",
+    "courseTitle": "DIFFERENTIAL GEOMETRY",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MATH F342",
+    "courseTitle": "DIFFERENTIAL GEOMETRY",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F343",
+    "courseTitle": "PARTIAL DIFF EQUATIONS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH F343",
+    "courseTitle": "PARTIAL DIFF EQUATIONS",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F424",
+    "courseTitle": "APPLIED STOCHASTIC PROCESS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH F424",
+    "courseTitle": "APPLIED STOCHASTIC PROCESS",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F425",
+    "courseTitle": "NUMERICAL LINEAR ALGEBRA",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MATH F425",
+    "courseTitle": "NUMERICAL LINEAR ALGEBRA",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F428",
+    "courseTitle": "TIME SERIES ANALYS & FORECAST",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "MATH F428",
+    "courseTitle": "TIME SERIES ANALYS & FORECAST",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F432",
+    "courseTitle": "APPLIED STATISTICAL METHODS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH F432",
+    "courseTitle": "APPLIED STATISTICAL METHODS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH F456",
+    "courseTitle": "COSMOLOGY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MATH F456",
+    "courseTitle": "COSMOLOGY",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH F471",
+    "courseTitle": "NONLINEAR OPTIMIZATION",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH F471",
+    "courseTitle": "NONLINEAR OPTIMIZATION",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH G514",
+    "courseTitle": "TOPICS IN ANALYSIS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "MATH G514",
+    "courseTitle": "TOPICS IN ANALYSIS",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH G515",
+    "courseTitle": "TOPICS IN DIFFER.EQUATIONS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH G515",
+    "courseTitle": "TOPICS IN DIFFER.EQUATIONS",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH U102",
+    "courseTitle": "ORD DIFF EQ & LINEAR ALGEBRA",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH U102",
+    "courseTitle": "ORD DIFF EQ & LINEAR ALGEBRA",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH U112",
+    "courseTitle": "ESS MULTIVAR CALCUL & DIFF EQ",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH U112",
+    "courseTitle": "ESS MULTIVAR CALCUL & DIFF EQ",
+    "type": "ENDSEM",
+    "date": "14/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH U113",
+    "courseTitle": "PROBABILITY & STATISTICS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MATH U113",
+    "courseTitle": "PROBABILITY & STATISTICS",
+    "type": "ENDSEM",
+    "date": "14/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH U114",
+    "courseTitle": "ESS PROBABILITY & STATISTICS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH U114",
+    "courseTitle": "ESS PROBABILITY & STATISTICS",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MATH U140",
+    "courseTitle": "FUNDAMENTALS OF REAL ANALYSIS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH U140",
+    "courseTitle": "FUNDAMENTALS OF REAL ANALYSIS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MATH U141",
+    "courseTitle": "DISCRETE MATHEMATICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MATH U141",
+    "courseTitle": "DISCRETE MATHEMATICS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F218",
+    "courseTitle": "ADVANCED MECHANICS OF SOLIDS",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ME F218",
+    "courseTitle": "ADVANCED MECHANICS OF SOLIDS",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F219",
+    "courseTitle": "MANUFACTURING PROCESSES",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ME F219",
+    "courseTitle": "MANUFACTURING PROCESSES",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F220",
+    "courseTitle": "HEAT TRANSFER",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME F220",
+    "courseTitle": "HEAT TRANSFER",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F221",
+    "courseTitle": "MECHANISMS AND MACHINES",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ME F221",
+    "courseTitle": "MECHANISMS AND MACHINES",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F315",
+    "courseTitle": "ADVANCED MANUFACTURING PROCESSES",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME F315",
+    "courseTitle": "ADVANCED MANUFACTURING PROCESSES",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F317",
+    "courseTitle": "ENGINES MOTORS AND MOBILITY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ME F317",
+    "courseTitle": "ENGINES MOTORS AND MOBILITY",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F318",
+    "courseTitle": "COMPUTER-AIDED DESIGN",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ME F318",
+    "courseTitle": "COMPUTER-AIDED DESIGN",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F319",
+    "courseTitle": "VIBRATIONS AND CONTROL",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME F319",
+    "courseTitle": "VIBRATIONS AND CONTROL",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F320",
+    "courseTitle": "ENGINEERING OPTIMIZATION",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ME F320",
+    "courseTitle": "ENGINEERING OPTIMIZATION",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F321",
+    "courseTitle": "DATA MINING IN MECHANICAL SCI",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ME F321",
+    "courseTitle": "DATA MINING IN MECHANICAL SCI",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F323",
+    "courseTitle": "ENERGY STORAGE TECHNOLOGIES",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ME F323",
+    "courseTitle": "ENERGY STORAGE TECHNOLOGIES",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F341",
+    "courseTitle": "PRIMEMOVERS & FLUID MACH",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME F341",
+    "courseTitle": "PRIMEMOVERS & FLUID MACH",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F414",
+    "courseTitle": "FUEL CELL SCIENCE AND TECHNOLOGY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ME F414",
+    "courseTitle": "FUEL CELL SCIENCE AND TECHNOLOGY",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F415",
+    "courseTitle": "GAS DYNAMICS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ME F415",
+    "courseTitle": "GAS DYNAMICS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F426",
+    "courseTitle": "INDUSTRY 4.0 IN MANUFACTURING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ME F426",
+    "courseTitle": "INDUSTRY 4.0 IN MANUFACTURING",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F432",
+    "courseTitle": "COMPUTER AIDED MANUFACT",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ME F432",
+    "courseTitle": "COMPUTER AIDED MANUFACT",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F435",
+    "courseTitle": "SHAPE MEMORY ALLOYS FUND & APP",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ME F435",
+    "courseTitle": "SHAPE MEMORY ALLOYS FUND & APP",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME F484",
+    "courseTitle": "AUTOMOTIVE TECHNOLOGY",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ME F484",
+    "courseTitle": "AUTOMOTIVE TECHNOLOGY",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME F485",
+    "courseTitle": "NUMERICAL TECHN FOR FLOW AND HEAT TRANSFER",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "ME F485",
+    "courseTitle": "NUMERICAL TECHN FOR FLOW AND HEAT TRANSFER",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME G515",
+    "courseTitle": "COMPUT FLUID DYNAMICS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ME G515",
+    "courseTitle": "COMPUT FLUID DYNAMICS",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME G520",
+    "courseTitle": "MULTIPHYSICS FINITE ELEMNT ANA",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "ME G520",
+    "courseTitle": "MULTIPHYSICS FINITE ELEMNT ANA",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME G522",
+    "courseTitle": "VIBRATIONS & CONDITION MONITOR",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME G522",
+    "courseTitle": "VIBRATIONS & CONDITION MONITOR",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "ME G528",
+    "courseTitle": "ROBOTICS & CONTROL",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME G528",
+    "courseTitle": "ROBOTICS & CONTROL",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME G534",
+    "courseTitle": "CONVECT HEAT & MASS TRAN",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME G534",
+    "courseTitle": "CONVECT HEAT & MASS TRAN",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME U141",
+    "courseTitle": "THERMODYNAMICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME U141",
+    "courseTitle": "THERMODYNAMICS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME G626",
+    "courseTitle": "Batteries, Fuel Cells and Other Electrochemical Storage Systems",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "ME G626",
+    "courseTitle": "Batteries, Fuel Cells and Other Electrochemical Storage Systems",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "ME G629",
+    "courseTitle": "Thermal Management in Packaging",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "ME G629",
+    "courseTitle": "Thermal Management in Packaging",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MEL G623",
+    "courseTitle": "ADVANCED VLSI DESIGN",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MEL G623",
+    "courseTitle": "ADVANCED VLSI DESIGN",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MEL G632",
+    "courseTitle": "ANALOG IC DESIGN",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "MEL G632",
+    "courseTitle": "ANALOG IC DESIGN",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MEL G641",
+    "courseTitle": "CAD FOR IC DESIGN",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MEL G641",
+    "courseTitle": "CAD FOR IC DESIGN",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MF F418",
+    "courseTitle": "LEAN MANUFACTURING",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MF F418",
+    "courseTitle": "LEAN MANUFACTURING",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MF F421",
+    "courseTitle": "SUPPLY CHAIN MANAGEMENT",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MF F421",
+    "courseTitle": "SUPPLY CHAIN MANAGEMENT",
+    "type": "ENDSEM",
+    "date": "08/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MF F485",
+    "courseTitle": "SUSTAINABLE MANUFACTURING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MF F485",
+    "courseTitle": "SUSTAINABLE MANUFACTURING",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MGTS F211",
+    "courseTitle": "PRINCIPLES OF MANAGEMENT",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MGTS F211",
+    "courseTitle": "PRINCIPLES OF MANAGEMENT",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MGTS F314",
+    "courseTitle": "ESSENTIALS OF FINANCIAL MGT.",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "MGTS F314",
+    "courseTitle": "ESSENTIALS OF FINANCIAL MGT.",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "MGTS F315",
+    "courseTitle": "FOUNDATIONS OF BUSINESS ANALYTICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MGTS F315",
+    "courseTitle": "FOUNDATIONS OF BUSINESS ANALYTICS",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MGTS U102",
+    "courseTitle": "INNOVATION & DESIGN THINKING",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "MST F339",
+    "courseTitle": "POLYMER MATERIALS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "MST F339",
+    "courseTitle": "POLYMER MATERIALS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "MST G522",
+    "courseTitle": "ADVANCED COMPOSITES",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "MST G522",
+    "courseTitle": "ADVANCED COMPOSITES",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHA F241",
+    "courseTitle": "PHARMACEUTICAL CHEMISTRY",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "PHA F241",
+    "courseTitle": "PHARMACEUTICAL CHEMISTRY",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA F242",
+    "courseTitle": "BIOLOGICAL CHEMISTRY",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "PHA F242",
+    "courseTitle": "BIOLOGICAL CHEMISTRY",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA F313",
+    "courseTitle": "INSTRU METHODS OF ANAL",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHA F313",
+    "courseTitle": "INSTRU METHODS OF ANAL",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHA F341",
+    "courseTitle": "PHARMACOLOGY II",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHA F341",
+    "courseTitle": "PHARMACOLOGY II",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA F342",
+    "courseTitle": "MEDICINAL CHEMISTRY II",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHA F342",
+    "courseTitle": "MEDICINAL CHEMISTRY II",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHA F343",
+    "courseTitle": "FORENSIC PHARMACY",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHA F343",
+    "courseTitle": "FORENSIC PHARMACY",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA F344",
+    "courseTitle": "NATURAL DRUGS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHA F344",
+    "courseTitle": "NATURAL DRUGS",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA F413",
+    "courseTitle": "PHARMA MANG & QUAL CONTR",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "PHA F413",
+    "courseTitle": "PHARMA MANG & QUAL CONTR",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHA F414",
+    "courseTitle": "BIOPHARMACEUTICS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "PHA F414",
+    "courseTitle": "BIOPHARMACEUTICS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHA F417",
+    "courseTitle": "PHARMACOECONO MICS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "PHA F417",
+    "courseTitle": "PHARMACOECONO MICS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA G532",
+    "courseTitle": "Q A & REGULATORY AFFAIRS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHA G532",
+    "courseTitle": "Q A & REGULATORY AFFAIRS",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA G546",
+    "courseTitle": "PHARMACEUTICAL BIO STATISTICS",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHA G546",
+    "courseTitle": "PHARMACEUTICAL BIO STATISTICS",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA G611",
+    "courseTitle": "ADVANCED PHARMACOLOGY",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHA G611",
+    "courseTitle": "ADVANCED PHARMACOLOGY",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHA G612",
+    "courseTitle": "PHARM KINET & CLINIC PHA",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHA G612",
+    "courseTitle": "PHARM KINET & CLINIC PHA",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA G617",
+    "courseTitle": "ADV DRUG DELIVERY SYSTEM",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHA G617",
+    "courseTitle": "ADV DRUG DELIVERY SYSTEM",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA G624",
+    "courseTitle": "PRINCIPLES OF TOXICOLOGY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "PHA G624",
+    "courseTitle": "PRINCIPLES OF TOXICOLOGY",
+    "type": "ENDSEM",
+    "date": "12/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA U214",
+    "courseTitle": "ANATOMY, PHYSIOLOGY & HYGIENE",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHA U214",
+    "courseTitle": "ANATOMY, PHYSIOLOGY & HYGIENE",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHA U216",
+    "courseTitle": "PHARMACEUTICAL FORMULATIONS I",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHA U216",
+    "courseTitle": "PHARMACEUTICAL FORMULATIONS I",
+    "type": "ENDSEM",
+    "date": "07/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F215",
+    "courseTitle": "INTRO TO ASTRO & ASTROPH",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHY F215",
+    "courseTitle": "INTRO TO ASTRO & ASTROPH",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F241",
+    "courseTitle": "ELECTROMAGNETIC THEORY II",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "PHY F241",
+    "courseTitle": "ELECTROMAGNETIC THEORY II",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHY F242",
+    "courseTitle": "QUANTUM MECHANICS I",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "PHY F242",
+    "courseTitle": "QUANTUM MECHANICS I",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHY F243",
+    "courseTitle": "MATHEMATICAL METHODS OF PHYSICS",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHY F243",
+    "courseTitle": "MATHEMATICAL METHODS OF PHYSICS",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F315",
+    "courseTitle": "THEORY OF RELATIVITY",
+    "type": "MIDSEM",
+    "date": "13/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "PHY F315",
+    "courseTitle": "THEORY OF RELATIVITY",
+    "type": "ENDSEM",
+    "date": "13/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHY F318",
+    "courseTitle": "ATOMS AND PHOTONS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "PHY F318",
+    "courseTitle": "ATOMS AND PHOTONS",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F341",
+    "courseTitle": "SOLID STATE PHYSICS",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHY F341",
+    "courseTitle": "SOLID STATE PHYSICS",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHY F342",
+    "courseTitle": "ATOMIC & MOLECULAR PHY",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "PHY F342",
+    "courseTitle": "ATOMIC & MOLECULAR PHY",
+    "type": "ENDSEM",
+    "date": "06/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F343",
+    "courseTitle": "NUCLEAR & PARTICLE PHY",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "PHY F343",
+    "courseTitle": "NUCLEAR & PARTICLE PHY",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHY F379",
+    "courseTitle": "THIN FILM TECHNOLOGY",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHY F379",
+    "courseTitle": "THIN FILM TECHNOLOGY",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F412",
+    "courseTitle": "INTRO TO QUAN FIELD THEO",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "PHY F412",
+    "courseTitle": "INTRO TO QUAN FIELD THEO",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F413",
+    "courseTitle": "PARTICLE PHYSICS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHY F413",
+    "courseTitle": "PARTICLE PHYSICS",
+    "type": "ENDSEM",
+    "date": "15/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY F435",
+    "courseTitle": "ADVANCED COMPUTATIONAL PHYSICS",
+    "type": "MIDSEM",
+    "date": "15/03",
+    "startTime": "2:00",
+    "endTime": "3:30"
+  },
+  {
+    "courseCode": "PHY F435",
+    "courseTitle": "ADVANCED COMPUTATIONAL PHYSICS",
+    "type": "ENDSEM",
+    "date": "18/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY U101",
+    "courseTitle": "CLASSICAL & QUANTUM WAVES",
+    "type": "MIDSEM",
+    "date": "09/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "PHY U101",
+    "courseTitle": "CLASSICAL & QUANTUM WAVES",
+    "type": "ENDSEM",
+    "date": "05/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "PHY U140",
+    "courseTitle": "QUANTUM MECHANICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHY U140",
+    "courseTitle": "QUANTUM MECHANICS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "PHY U141",
+    "courseTitle": "MATH & COMP METHODS IN PHYSICS",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "PHY U141",
+    "courseTitle": "MATH & COMP METHODS IN PHYSICS",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "SCM G512",
+    "courseTitle": "DEMAND MANAGEMENT AND SUPPLY PLANNING",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "SCM G512",
+    "courseTitle": "DEMAND MANAGEMENT AND SUPPLY PLANNING",
+    "type": "ENDSEM",
+    "date": "03/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "SCM G516",
+    "courseTitle": "PRODUCT LIFECYCLE MANAGEMENT",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "9:30",
+    "endTime": "11:00"
+  },
+  {
+    "courseCode": "SCM G516",
+    "courseTitle": "PRODUCT LIFECYCLE MANAGEMENT",
+    "type": "ENDSEM",
+    "date": "10/05",
+    "startTime": "09:30",
+    "endTime": "12:30"
+  },
+  {
+    "courseCode": "SNS F213",
+    "courseTitle": "MATERIAL SCIENCE & ENGINEERING",
+    "type": "MIDSEM",
+    "date": "08/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "SNS F213",
+    "courseTitle": "MATERIAL SCIENCE & ENGINEERING",
+    "type": "ENDSEM",
+    "date": "04/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "SNS F214",
+    "courseTitle": "FUNDA OF SOLID STATE PHYSICS",
+    "type": "MIDSEM",
+    "date": "11/03",
+    "startTime": "11:30",
+    "endTime": "1:00"
+  },
+  {
+    "courseCode": "SNS F214",
+    "courseTitle": "FUNDA OF SOLID STATE PHYSICS",
+    "type": "ENDSEM",
+    "date": "14/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  },
+  {
+    "courseCode": "SNS F243",
+    "courseTitle": "MATERIALS & NANOSCALE CHARACT",
+    "type": "MIDSEM",
+    "date": "12/03",
+    "startTime": "4:00",
+    "endTime": "5:30"
+  },
+  {
+    "courseCode": "SNS F243",
+    "courseTitle": "MATERIALS & NANOSCALE CHARACT",
+    "type": "ENDSEM",
+    "date": "11/05",
+    "startTime": "14:00",
+    "endTime": "17:00"
+  }
+]
