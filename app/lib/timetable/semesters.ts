@@ -1,7 +1,8 @@
 import masterTTFirstSem2627 from "@/data/mastertt.json"
+import masterTTSecondSem2627 from "@/data/draft_timetable_2026_27.json"
 import masterTTSecondSem2526 from "@/data/timetable_converted.json"
 
-export type SemesterId = "2026-27-sem1" | "2025-26-sem2"
+export type SemesterId = "2026-27-sem1" | "2026-27-sem2" | "2025-26-sem2"
 
 export interface SemesterMeta {
   id: SemesterId
@@ -25,6 +26,14 @@ export const SEMESTERS: SemesterMeta[] = [
     academicYearStart: 2026,
   },
   {
+    id: "2026-27-sem2",
+    label: "Second Sem 2026-27",
+    shortLabel: "Sem II 26-27",
+    fileName: "draft_timetable_2026_27.json",
+    term: "sem2",
+    academicYearStart: 2026,
+  },
+  {
     id: "2025-26-sem2",
     label: "Second Sem 2025-26",
     shortLabel: "Sem II 25-26",
@@ -38,11 +47,12 @@ export const DEFAULT_SEMESTER: SemesterId = "2026-27-sem1"
 
 const MASTER_TT_MAP: Record<SemesterId, any[]> = {
   "2026-27-sem1": masterTTFirstSem2627 as any[],
+  "2026-27-sem2": masterTTSecondSem2627 as any[],
   "2025-26-sem2": masterTTSecondSem2526 as any[],
 }
 
 export function isValidSemester(value?: string | null): value is SemesterId {
-  return value === "2026-27-sem1" || value === "2025-26-sem2"
+  return value === "2026-27-sem1" || value === "2026-27-sem2" || value === "2025-26-sem2"
 }
 
 export function normalizeSemester(value?: string | null): SemesterId {
