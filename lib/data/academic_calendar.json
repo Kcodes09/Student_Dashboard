@@ -337,6 +337,21 @@
       "holiday": false
     },
     {
+      "date": "2027-02-19",
+      "label": "PEARL - 2027 (Class work suspended)",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-20",
+      "label": "PEARL - 2027 (Class work suspended)",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-21",
+      "label": "PEARL - 2027 (Class work suspended)",
+      "holiday": false
+    },
+    {
       "date": "2027-02-25",
       "label": "Last date for withdrawal from courses (tentative)",
       "holiday": false
@@ -377,11 +392,6 @@
       "holiday": false
     },
     {
-      "date": "2027-03-14",
-      "label": "Mid-semester examinations (classwork suspended)",
-      "holiday": false
-    },
-    {
       "date": "2027-03-15",
       "label": "Mid-semester examinations (classwork suspended)",
       "holiday": false
@@ -414,7 +424,7 @@
     {
       "date": "2027-04-07",
       "label": "Ugadi (H for Hyderabad Campus)",
-      "holiday": false
+      "holiday": true
     },
     {
       "date": "2027-04-14",

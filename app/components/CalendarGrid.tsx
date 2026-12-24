@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useMemo } from "react"
+import { useState, useMemo, useEffect } from "react"
 import clsx from "clsx"
 import type { Session, Exam, CalendarDay } from "@/types/timetable"
 import { motion, AnimatePresence } from "framer-motion"
@@ -43,6 +43,12 @@ export default function CalendarGrid({
   const [year, setYear] = useState(initialYear)
   const [month, setMonth] = useState(initialMonth)
   const [selectedDate, setSelectedDate] = useState<Date | null>(null)
+
+  useEffect(() => {
+    setYear(initialYear)
+    setMonth(initialMonth)
+    setSelectedDate(null)
+  }, [initialYear, initialMonth])
 
   const jsMonth = month - 1
   const totalDays = daysInMonth(year, jsMonth)

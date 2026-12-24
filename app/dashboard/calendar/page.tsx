@@ -112,7 +112,14 @@ export default async function CalendarPage() {
 
   const examList: Exam[] = [...official, ...user]
 
-  const calendarDates = calendar.days.map(d => d.date).sort()
+  const examsYearStr = String(semesterMeta.examsYear)
+  const semesterDays = calendar.days.filter(d => d.date.startsWith(examsYearStr))
+  const semesterCalendar = {
+    year: semesterMeta.examsYear,
+    days: semesterDays.length > 0 ? semesterDays : calendar.days,
+  }
+
+  const calendarDates = semesterCalendar.days.map(d => d.date).sort()
   const minDateStr = calendarDates[0]
   const maxDateStr = calendarDates[calendarDates.length - 1]
 
@@ -123,8 +130,8 @@ export default async function CalendarPage() {
   const d = String(today.getDate()).padStart(2, "0")
   const todayStr = `${y}-${m}-${d}`
 
-  let initialYear = calendar.year
-  let initialMonth = 7
+  let initialYear = semesterMeta.examsYear
+  let initialMonth = semesterMeta.term === "sem2" ? 1 : 8
 
   if (minDateStr && maxDateStr && todayStr >= minDateStr && todayStr <= maxDateStr) {
     initialYear = today.getFullYear()
@@ -141,7 +148,7 @@ export default async function CalendarPage() {
       <CalendarGrid
         sessions={sessions}
         exams={examList}
-        calendar={calendar}
+        calendar={semesterCalendar}
         initialYear={initialYear}
         initialMonth={initialMonth}
       />
